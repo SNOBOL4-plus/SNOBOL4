@@ -11,11 +11,11 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 10,mandelbrot_6,mandelbrot_6.pas,benchmarksgame_fpc__mandelbrot_6,benchmarksgame_fpc,90,0,131072,4096,60,,fpc
 11,mandelbrot_7,mandelbrot_7.pas,benchmarksgame_fpc__mandelbrot_7,benchmarksgame_fpc,100,0,131072,4096,60,,fpc
 12,mandelbrot_8,mandelbrot_8.pas,benchmarksgame_fpc__mandelbrot_8,benchmarksgame_fpc,116,0,131072,4096,60,,fpc
-13,nbody_1,nbody_1.pas,benchmarksgame_fpc__nbody_1,benchmarksgame_fpc,152,0,131072,4096,60,,iso
-14,nbody_2,nbody_2.pas,benchmarksgame_fpc__nbody_2,benchmarksgame_fpc,154,0,131072,4096,60,,iso
-15,nbody_3,nbody_3.pas,benchmarksgame_fpc__nbody_3,benchmarksgame_fpc,168,0,131072,4096,60,,iso
-16,pidigits_1,pidigits_1.pas,benchmarksgame_fpc__pidigits_1,benchmarksgame_fpc,530,0,131072,4096,60,,iso
-17,pidigits_2,pidigits_2.pas,benchmarksgame_fpc__pidigits_2,benchmarksgame_fpc,134,0,131072,4096,60,,iso
+13,nbody_1,nbody_1.pas,benchmarksgame_fpc__nbody_1,benchmarksgame_fpc,152,0,131072,4096,60,,fpc-iso
+14,nbody_2,nbody_2.pas,benchmarksgame_fpc__nbody_2,benchmarksgame_fpc,154,0,131072,4096,60,,fpc-iso
+15,nbody_3,nbody_3.pas,benchmarksgame_fpc__nbody_3,benchmarksgame_fpc,168,0,131072,4096,60,,fpc-iso
+16,pidigits_1,pidigits_1.pas,benchmarksgame_fpc__pidigits_1,benchmarksgame_fpc,530,0,131072,4096,60,,fpc-iso
+17,pidigits_2,pidigits_2.pas,benchmarksgame_fpc__pidigits_2,benchmarksgame_fpc,134,0,131072,4096,60,,fpc-iso
 18,pidigits_3,pidigits_3.pas,benchmarksgame_fpc__pidigits_3,benchmarksgame_fpc,75,0,131072,4096,60,,fpc
 19,revcomp_2,revcomp_2.pas,benchmarksgame_fpc__revcomp_2,benchmarksgame_fpc,116,0,131072,4096,60,,fpc
 20,spectralnorm_1,spectralnorm_1.pas,benchmarksgame_fpc__spectralnorm_1,benchmarksgame_fpc,67,0,131072,4096,60,,fpc
