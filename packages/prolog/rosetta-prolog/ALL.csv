@@ -659,7 +659,7 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 658,program-termination-1,program-termination-1.pl,rosetta-prolog__program-termination-1,rosetta-prolog,1,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 659,proper-divisors-2,proper-divisors-2.pl,rosetta-prolog__proper-divisors-2,rosetta-prolog,14,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 660,remove-duplicate-elements-2,remove-duplicate-elements-2.pl,rosetta-prolog__remove-duplicate-elements-2,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
-661,remove-duplicate-elements-4,remove-duplicate-elements-4.pl,rosetta-prolog__remove-duplicate-elements-4,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
+661,remove-duplicate-elements-4,remove-duplicate-elements-4.pl,rosetta-prolog__remove-duplicate-elements-4,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,fresh-vars
 662,rep-string,rep-string.pl,rosetta-prolog__rep-string,rosetta-prolog,32,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 663,reverse-a-string-1,reverse-a-string-1.pl,rosetta-prolog__reverse-a-string-1,rosetta-prolog,1,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
 664,rot-13-3,rot-13-3.pl,rosetta-prolog__rot-13-3,rosetta-prolog,2,0,131072,,300,,swi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,merged,
