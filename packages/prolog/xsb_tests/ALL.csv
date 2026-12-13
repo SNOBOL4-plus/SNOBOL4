@@ -656,7 +656,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 669,prolog_tests_mf_file6,xsb_tests__prolog_tests_mf_file6,xsb_tests,8,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 671,prolog_tests_test_ground_cyc,xsb_tests__prolog_tests_test_ground_cyc,xsb_tests,32,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 673,prolog_tests_test_memory_ovrflw_1,xsb_tests__prolog_tests_test_memory_ovrflw_1,xsb_tests,80,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-674,prolog_tests_test_memory_ovrflw_2,xsb_tests__prolog_tests_test_memory_ovrflw_2,xsb_tests,73,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+674,prolog_tests_test_memory_ovrflw_2,xsb_tests__prolog_tests_test_memory_ovrflw_2,xsb_tests,73,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 675,python_tests_px_callbacks,xsb_tests__python_tests_px_callbacks,xsb_tests,26,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 676,python_tests_px_clpr,xsb_tests__python_tests_px_clpr,xsb_tests,28,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 677,python_tests_test_xsb_callbacks,xsb_tests__python_tests_test_xsb_callbacks,xsb_tests,26,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -697,7 +697,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 717,sub_table_tests_recursive_aboltest,xsb_tests__sub_table_tests_recursive_aboltest,xsb_tests,36,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 718,sub_table_tests_sets,xsb_tests__sub_table_tests_sets,xsb_tests,37,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 719,sub_table_tests_testdyntable,xsb_tests__sub_table_tests_testdyntable,xsb_tests,12,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-720,sub_table_tests_testh,xsb_tests__sub_table_tests_testh,xsb_tests,26,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+720,sub_table_tests_testh,xsb_tests__sub_table_tests_testh,xsb_tests,26,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 721,sub_table_tests_tfinda,xsb_tests__sub_table_tests_tfinda,xsb_tests,19,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 722,sub_table_tests_trdat,xsb_tests__sub_table_tests_trdat,xsb_tests,4,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 723,sub_table_tests_unw_tr1,xsb_tests__sub_table_tests_unw_tr1,xsb_tests,107,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
