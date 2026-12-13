@@ -1,0 +1,2 @@
+# ALL.mask -- line masks for this package (entry<TAB>L<n>-or-python-regex-or-PART:regex<TAB>reason), read by harness t on both streams.
+webtbs/tw17598	PART:^Exception at ([0-9A-Fa-f]+): 	the machine's own value: ExceptAddr, the code address the exception was raised at (fpc 000000000040126D in its own binary), printed by ShowException; masked, one token on both sides, the class and message stay graded (the PRESIDENT 12-12, DEVELOPER-01 measured)
