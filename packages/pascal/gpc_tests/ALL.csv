@@ -48,7 +48,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 47,artur1b,artur1b.pas,gpc_tests__artur1b,gpc_tests,23,0,131072,4096,60,,gpc
 48,arval,arval.pas,gpc_tests__arval,gpc_tests,28,0,131072,4096,60,,gpc
 49,asmnames,asmnames.pas,gpc_tests__asmnames,gpc_tests,17,0,131072,4096,60,,gpc
-50,asmtest,asmtest.pas,gpc_tests__asmtest,gpc_tests,99,0,131072,4096,60,,gpc
 51,assgnd1,assgnd1.pas,gpc_tests__assgnd1,gpc_tests,24,0,131072,4096,60,,gpc
 52,assumptions,assumptions.pas,gpc_tests__assumptions,gpc_tests,92,0,131072,4096,60,,fpc-iso
 53,atexit1,atexit1.pas,gpc_tests__atexit1,gpc_tests,18,0,131072,4096,60,,gpc
@@ -1903,7 +1902,6 @@ rank,entry,path,origin,package,n_lines,want_rc,heap_kb,stack_kb,timeout_s,compil
 1902,fjf727,fjf727.pas,gpc_tests__fjf727,gpc_tests,16,0,131072,4096,60,,gpc
 1903,fjf728a,fjf728a.pas,gpc_tests__fjf728a,gpc_tests,37,0,131072,4096,60,,fpc-iso
 1904,fjf729,fjf729.pas,gpc_tests__fjf729,gpc_tests,22,0,131072,4096,60,,gpc
-1905,fjf73,fjf73.pas,gpc_tests__fjf73,gpc_tests,28,0,131072,4096,60,,gpc
 1906,fjf731a,fjf731a.pas,gpc_tests__fjf731a,gpc_tests,15,0,131072,4096,60,,fpc-iso
 1907,fjf731b,fjf731b.pas,gpc_tests__fjf731b,gpc_tests,12,0,131072,4096,60,,fpc
 1908,fjf732,fjf732.pas,gpc_tests__fjf732,gpc_tests,8,0,131072,4096,60,,gpc

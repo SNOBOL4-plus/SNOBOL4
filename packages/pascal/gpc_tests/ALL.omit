@@ -720,3 +720,5 @@ todo/fjf139.pas: NOT-ITS-OWN-ANSWER: gpc 20070904 does not give the test's own a
 todo/fjf221.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Mfpc does not give the test's own answer (OK): its first line is 'Failed: 1, 2147483648'; measured by gpc_own_check.py (the grader 2026-11-20)
 todo/fjf403a.pas: NOT-ITS-OWN-ANSWER: gpc 20070904 does not give the test's own answer (OK): its first line is 'failed '; measured by gpc_own_check.py (the grader 2026-11-20)
 todo/kevin2.pas: NOT-ITS-OWN-ANSWER: fpc 3.2.2 -Miso does not give the test's own answer (OK): its first line is 'failed:           1'; measured by gpc_own_check.py (the grader 2026-11-20)
+asmtest.pas: INLINE_ASSEMBLER: GCC extended asm at line 25
+fjf73.pas: INLINE_ASSEMBLER: GCC extended asm at line 6
