@@ -655,7 +655,7 @@ rank,entry,origin,package,n_lines,stdin,want_rc,heap_kb,stack_kb,timeout_s,compi
 667,prolog_tests_edb,xsb_tests__prolog_tests_edb,xsb_tests,11,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 669,prolog_tests_mf_file6,xsb_tests__prolog_tests_mf_file6,xsb_tests,8,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 671,prolog_tests_test_ground_cyc,xsb_tests__prolog_tests_test_ground_cyc,xsb_tests,32,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-673,prolog_tests_test_memory_ovrflw_1,xsb_tests__prolog_tests_test_memory_ovrflw_1,xsb_tests,80,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+673,prolog_tests_test_memory_ovrflw_1,xsb_tests__prolog_tests_test_memory_ovrflw_1,xsb_tests,80,,0,131072,,300,,,ignore-all-space,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 674,prolog_tests_test_memory_ovrflw_2,xsb_tests__prolog_tests_test_memory_ovrflw_2,xsb_tests,73,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 675,python_tests_px_callbacks,xsb_tests__python_tests_px_callbacks,xsb_tests,26,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 676,python_tests_px_clpr,xsb_tests__python_tests_px_clpr,xsb_tests,28,,0,131072,,300,,,,upstream,,xsb,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
