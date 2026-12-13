@@ -4944,3 +4944,4 @@ zig-zag-matrix	^Target OS: .*$	the oracle's installation, never the program's an
 zig-zag-matrix	^Compiling .*$	the oracle's installation, never the program's answer (step 2c-ii)
 zig-zag-matrix	^Fatal: Compilation aborted$	the oracle's installation, never the program's answer (step 2c-ii)
 zig-zag-matrix	^Error: /usr/bin/ppcx64 returned an error exitcode$	the oracle's installation, never the program's answer (step 2c-ii)
+create-an-object-at-a-given-address	PART:^The "(?:origem|copy)" adress is:( +[0-9]+)$	the machine's own value: the address of the global origem in the running process (fpc 4388928, SCRIP 1410567280), one token a line on both sides; the aliasing is graded by 10 and 2 reaching both names (the PRESIDENT 12-12, DEVELOPER-16 measured)
