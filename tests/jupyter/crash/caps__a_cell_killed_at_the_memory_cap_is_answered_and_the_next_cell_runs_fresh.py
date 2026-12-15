@@ -2,6 +2,7 @@
 # caps: a kernel pushed into its memory cap (Lon 2026-12-15; the PRESIDENT's containment check). The kernel runs in its own systemd scope of 200 MB (the client stays outside it), one cell of 9000 statements fills the session, then the next cell must get a reply and run in a fresh session (its variable v0, set by the big cell, is gone). Exit 2 when the cap was never approached (the witness then proves nothing). Run: python3 -P THIS_FILE ROOT. Exit 0 when the kernel lived and the next cell ran fresh, 1 when it died, hung, answered an error, or ran in the old session.
 import os, sys, json, shutil, signal, subprocess, tempfile
 ROOT = os.path.abspath(sys.argv[1])
+os.environ['SCRIP_CELL_MEM_MB'] = '0'  # the per-cell cap is off here: this witness drives the kernel's own three-quarters rule (cell_memory_cap__ witnesses the cap)
 NAME = os.path.basename(__file__)[:-3]
 CAP = 200 * 1024 * 1024
 SCRATCH = tempfile.mkdtemp(prefix='crash-', dir=os.path.join(ROOT, '.scratch') if os.path.isdir(os.path.join(ROOT, '.scratch')) else None)
