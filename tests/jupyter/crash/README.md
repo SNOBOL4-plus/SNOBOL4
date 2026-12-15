@@ -36,7 +36,7 @@ A crash that a Raku cell or Raku source causes is ignored (Lon 2026-12-15: "sinc
 - **It fails on the parent commit and passes on the commit that cures it.** Push it here first, then the SCRIP commit that names it.
 - A notebook (`.ipynb`) or SCRIPtix document (`.md`) that a witness uses lives here beside it. It may be carved from any demo or test of corpus. A notebook is checked in with its outputs empty and `execution_count` null.
 
-`kernel_core__a_fresh_kernel_answers_info_and_a_cell.py` is the control and the template. It starts a kernel, checks that it answers, runs a cell and shuts it down. Copy it to start a witness. Its helpers are `start(spec)`, `run(kc, code)`, `alive(km, kc, when)` (the check after an attack), `verdict(ok, why)` (prints the line, kills by pid, exits) and `tree(pid)` (a process and its descendants). Put the attack between `start()` and the last `alive()`.
+`kernel_core__a_fresh_kernel_answers_info_and_a_cell.py` is the control and the template. It starts a kernel, checks that it answers, runs a cell and shuts it down. Copy it to start a witness, and use its `start()`, never one of your own: it installs the specs in the scratch folder, reads them from there alone, and stops with WRONG KERNEL unless `/proc/PID/exe` of the kernel is `ROOT/scrip`. Its helpers are `start(spec)`, `run(kc, code)`, `alive(km, kc, when)` (the check after an attack), `verdict(ok, why)` (prints the line, kills by pid, exits) and `tree(pid)` (a process and its descendants). Put the attack between `start()` and the last `alive()`.
 
 ## The record
 
