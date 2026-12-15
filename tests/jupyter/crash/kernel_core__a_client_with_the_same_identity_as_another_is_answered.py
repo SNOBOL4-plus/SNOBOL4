@@ -73,6 +73,10 @@ def drain(kc):
     while True:
         try: kc.get_iopub_msg(timeout=0.5)
         except Exception: return
+def settle(kc):
+    while True:
+        try: kc.get_shell_msg(timeout=2)
+        except Exception: return
 try:
     km, kc = start()
     alive(km, kc, 'at the start')
@@ -91,6 +95,7 @@ try:
     km.interrupt_kernel()
     if not info(kc3, kc3.shell_channel, 20): verdict(False, 'the client after one that left mid-cell got no kernel_info reply on shell within 20 s of an interrupt')
     drain(kc3)
+    settle(kc3)
     alive(km, kc3, 'after a client left mid-cell')
     verdict(True, 'a second client and the client after one that left mid-cell are answered on shell and control')
 except SystemExit: raise
