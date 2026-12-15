@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+# kernel_core: the control. A fresh scrip --kernel answers kernel_info and a one-line cell, and dies when shut down. Every witness of this
+# folder ends with the same check after its attack; copy this file to start one (README.md). Run: python3 -P THIS_FILE ROOT
+import os, sys, time, signal, shutil, subprocess, tempfile
+ROOT = os.path.abspath(sys.argv[1])
+NAME = os.path.basename(__file__)[:-3]
+SCRATCH = tempfile.mkdtemp(prefix='crash-', dir=os.path.join(ROOT, '.scratch') if os.path.isdir(os.path.join(ROOT, '.scratch')) else None)
+PIDS = []
+def tree(pid):
+    out = [pid]
+    try:
+        for t in os.listdir('/proc/%d/task' % pid):
+            for c in open('/proc/%d/task/%s/children' % (pid, t)).read().split(): out += tree(int(c))
+    except OSError: pass
+    return out
+def kill_all():
+    for p in [q for p in PIDS for q in tree(p)]:
+        try: os.kill(p, signal.SIGKILL)
+        except OSError: pass
+    shutil.rmtree(SCRATCH, ignore_errors=True)
+def verdict(ok, why):
+    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why)
+    kill_all()
+    os._exit(0 if ok else 1)
+def start(spec='scrip'):
+    subprocess.run([ROOT + '/scrip', '--kernel-install', SCRATCH + '/kernels'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
+    os.environ['JUPYTER_PATH'] = SCRATCH
+    from jupyter_client import KernelManager
+    km = KernelManager(kernel_name=spec)
+    km.start_kernel(cwd=SCRATCH)
+    PIDS.append(km.provisioner.process.pid)
+    kc = km.client()
+    kc.start_channels()
+    kc.wait_for_ready(timeout=30)
+    return km, kc
+def run(kc, code, timeout=30):
+    out = []
+    try: r = kc.execute_interactive(code, timeout=timeout, output_hook=lambda m: out.append(m['content'].get('text', '')) if m['msg_type'] == 'stream' else None)
+    except Exception as e: return None, 'no reply in %d s (%s)' % (timeout, type(e).__name__)
+    return r['content']['status'], ''.join(out)
+def alive(km, kc, when):
+    if not km.is_alive(): verdict(False, 'the kernel process died ' + when)
+    try: r = kc.kernel_info(reply=True, timeout=30)
+    except Exception as e: verdict(False, 'no kernel_info reply in 30 s ' + when)
+    if r['content'].get('status') != 'ok': verdict(False, 'kernel_info answered %s %s' % (r['content'].get('status'), when))
+    st, out = run(kc, "%%snobol4\n OUTPUT = 'alive'")
+    if st != 'ok' or out != 'alive\n': verdict(False, 'a one-line cell %s answered %r %r' % (when, st, out))
+try:
+    km, kc = start()
+    alive(km, kc, 'at the start')
+    st, out = run(kc, '%%icon\nprocedure main(); write("icon ", 6 * 7); end')
+    if st != 'ok' or out != 'icon 42\n': verdict(False, 'an Icon cell answered %r %r' % (st, out))
+    alive(km, kc, 'after an Icon cell')
+    pid = km.provisioner.process.pid
+    km.shutdown_kernel(now=False)
+    for _ in range(100):
+        if not os.path.exists('/proc/%d' % pid) or open('/proc/%d/stat' % pid).read().split()[2] == 'Z': break
+        time.sleep(0.1)
+    else: verdict(False, 'the kernel did not end within 10 s of a shutdown_request')
+    verdict(True, 'kernel_info and a cell answered, and a shutdown ended the kernel')
+except SystemExit: raise
+except BaseException as e: verdict(False, 'the witness broke: %s: %s' % (type(e).__name__, e))
