@@ -24,12 +24,23 @@ def verdict(ok, why):
     kill_all()
     os._exit(0 if ok else 1)
 def start(spec='scrip'):
-    subprocess.run([ROOT + '/scrip', '--kernel-install', SCRATCH + '/kernels'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-    os.environ['JUPYTER_PATH'] = SCRATCH
+    want = os.path.realpath(ROOT + '/scrip')
+    if not os.path.isfile(want):
+        print('WRONG KERNEL: no scrip at ' + want, flush=True)
+        os._exit(2)
+    subprocess.run([want, '--kernel-install', SCRATCH + '/kernels'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
     from jupyter_client import KernelManager
-    km = KernelManager(kernel_name=spec)
+    from jupyter_client.kernelspec import KernelSpecManager
+    ksm = KernelSpecManager()
+    ksm.kernel_dirs = [SCRATCH + '/kernels']
+    km = KernelManager(kernel_spec_manager=ksm, kernel_name=spec)
     km.start_kernel(cwd=SCRATCH)
     PIDS.append(km.provisioner.process.pid)
+    got = os.path.realpath('/proc/%d/exe' % km.provisioner.process.pid)
+    if got != want:
+        print('WRONG KERNEL: ' + got, flush=True)
+        kill_all()
+        os._exit(2)
     kc = km.client()
     kc.start_channels()
     kc.wait_for_ready(timeout=30)
