@@ -39,6 +39,7 @@ def attack(tmp):
     km = KernelManager(kernel_name="scrip-pascal", kernel_spec_manager=KernelSpecManager(kernel_dirs=[kd]))
     km.start_kernel(env={**os.environ, "TMPDIR": tmp})
     pid = km.provisioner.process.pid
+    if os.path.realpath(os.readlink("/proc/%d/exe" % pid)) != os.path.realpath(SCRIP): km.shutdown_kernel(now=True); return "WRONG KERNEL: the kernel runs %s, not %s" % (os.readlink("/proc/%d/exe" % pid), SCRIP)
     kc = km.client()
     kc.start_channels()
     try:
