@@ -1,74 +1,89 @@
-# A Pascal cell reads a line from the kernel's stdin (readln), the client does not answer, and ONE interrupt arrives.
-# Before the cure the kernel's first interrupt while a read waits wrote a 0xFF byte into the cell's stdin and let the cell go on;
-# no reader of the runtime takes 0xFF for end of input, so readln waited for a newline for ever: no execute_reply, no kernel_info,
-# the kernel busy until it was killed. Green: the cell ends (an error reply with the interrupt, or ok), and the kernel answers
-# kernel_info and a one-line cell after it.
-import os, sys, time, queue, shutil, signal, subprocess, tempfile
-from jupyter_client import KernelManager
-from jupyter_client.kernelspec import KernelSpecManager
+#!/usr/bin/env python3
+# cells_pascal: a Pascal cell reads a line from the kernel's stdin (readln), the client does not answer, and ONE interrupt arrives.
+# Before the cure (SCRIP f4f28e82e) the kernel's first interrupt while a read waits wrote a 0xFF byte into the cell's stdin as end of
+# input; no reader of the runtime takes 0xFF for end of input, so readln waited for a newline for ever: no execute_reply, no kernel_info,
+# the kernel busy until it was killed. Green: the cell ends after the interrupt, and the kernel answers kernel_info and a one-line cell.
+# Run: python3 -P THIS_FILE ROOT. The kernel is started by start() of the template kernel_core (README.md): ROOT/scrip, checked by exe.
+import os, sys, time, queue, signal, shutil, subprocess, tempfile
 ROOT = os.path.abspath(sys.argv[1])
-SCRIP = os.path.join(ROOT, "scrip")
+NAME = os.path.basename(__file__)[:-3]
+SCRATCH = tempfile.mkdtemp(prefix='crash-', dir=os.path.join(ROOT, '.scratch') if os.path.isdir(os.path.join(ROOT, '.scratch')) else None)
+PIDS = []
 def tree(pid):
-    out, todo = [], [pid]
-    while todo:
-        p = todo.pop()
-        try: kids = [int(c) for c in open("/proc/%d/task/%d/children" % (p, p)).read().split()]
-        except OSError: kids = []
-        out += kids
-        todo += kids
+    out = [pid]
+    try:
+        for t in os.listdir('/proc/%d/task' % pid):
+            for c in open('/proc/%d/task/%s/children' % (pid, t)).read().split(): out += tree(int(c))
+    except OSError: pass
     return out
-def reply(chan, mid, t):
-    end = time.time() + t
-    while time.time() < end:
-        try: r = chan.get_msg(timeout=0.5)
-        except queue.Empty: continue
-        if r["parent_header"].get("msg_id") == mid: return r
-    return None
-def cell(kc, code, want, t):
-    mid = kc.execute(code)
-    if not reply(kc.shell_channel, mid, t): return "no execute reply within %d s" % t
-    txt, end = "", time.time() + 10
-    while want not in txt and time.time() < end:
-        try: r = kc.iopub_channel.get_msg(timeout=0.5)
-        except queue.Empty: continue
-        if r["msg_type"] == "stream" and r["parent_header"].get("msg_id") == mid: txt += r["content"]["text"]
-    return None if want in txt else "the cell printed %r" % txt[:80]
-def attack(tmp):
-    kd = os.path.join(tmp, "jp", "kernels")
-    subprocess.run([SCRIP, "--kernel-install", kd], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-    km = KernelManager(kernel_name="scrip-pascal", kernel_spec_manager=KernelSpecManager(kernel_dirs=[kd]))
-    km.start_kernel(env={**os.environ, "TMPDIR": tmp})
-    pid = km.provisioner.process.pid
-    if os.path.realpath(os.readlink("/proc/%d/exe" % pid)) != os.path.realpath(SCRIP): km.shutdown_kernel(now=True); return "WRONG KERNEL: the kernel runs %s, not %s" % (os.readlink("/proc/%d/exe" % pid), SCRIP)
+def kill_all():
+    for p in [q for p in PIDS for q in tree(p)]:
+        try: os.kill(p, signal.SIGKILL)
+        except OSError: pass
+    shutil.rmtree(SCRATCH, ignore_errors=True)
+def verdict(ok, why):
+    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why, flush=True)
+    kill_all()
+    os._exit(0 if ok else 1)
+def start(spec='scrip'):
+    want = os.path.realpath(ROOT + '/scrip')
+    if not os.path.isfile(want):
+        print('WRONG KERNEL: no scrip at ' + want, flush=True)
+        os._exit(2)
+    subprocess.run([want, '--kernel-install', SCRATCH + '/kernels'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
+    from jupyter_client import KernelManager
+    from jupyter_client.kernelspec import KernelSpecManager
+    ksm = KernelSpecManager()
+    ksm.kernel_dirs = [SCRATCH + '/kernels']
+    km = KernelManager(kernel_spec_manager=ksm, kernel_name=spec)
+    km.start_kernel(cwd=SCRATCH)
+    PIDS.append(km.provisioner.process.pid)
+    got = os.path.realpath('/proc/%d/exe' % km.provisioner.process.pid)
+    if got != want:
+        print('WRONG KERNEL: ' + got, flush=True)
+        kill_all()
+        os._exit(2)
     kc = km.client()
     kc.start_channels()
-    try:
-        kc.wait_for_ready(timeout=60)
-        mid = kc.execute("program rd; var s: string; begin readln(s); writeln('got [', s, ']') end.", allow_stdin=True)
-        end, asked = time.time() + 30, False
-        while time.time() < end and not asked:
-            try: asked = kc.stdin_channel.get_msg(timeout=0.5)["msg_type"] == "input_request"
-            except queue.Empty: pass
-        if not asked: return "the cell never asked for a line of input"
-        time.sleep(1)
-        km.interrupt_kernel()
-        if not reply(kc.shell_channel, mid, 30): return "the cell that waits for a line never ended after one interrupt: no execute_reply within 30 s"
-        if not km.is_alive(): return "the kernel died"
-        if not reply(kc.shell_channel, kc.kernel_info(), 30): return "no kernel_info reply within 30 s"
-        why = cell(kc, "program ok; begin writeln('ALIVE') end.", "ALIVE", 30)
-        return "the one-line cell after: " + why if why else None
-    finally:
-        kids = tree(pid)
-        kc.stop_channels()
-        for p in kids + [pid]:
-            try: os.kill(p, signal.SIGKILL)
-            except OSError: pass
-        km.cleanup_resources()
-os.makedirs(os.path.join(ROOT, ".scratch"), exist_ok=True)
-tmp = tempfile.mkdtemp(prefix="crash_readln_", dir=os.path.join(ROOT, ".scratch"))
+    kc.wait_for_ready(timeout=30)
+    return km, kc
+def run(kc, code, timeout=30):
+    out = []
+    try: r = kc.execute_interactive(code, timeout=timeout, output_hook=lambda m: out.append(m['content'].get('text', '')) if m['msg_type'] == 'stream' else None)
+    except Exception as e: return None, 'no reply in %d s (%s)' % (timeout, type(e).__name__)
+    return r['content']['status'], ''.join(out)
+def alive(km, kc, when):
+    if not km.is_alive(): verdict(False, 'the kernel process died ' + when)
+    try: r = kc.kernel_info(reply=True, timeout=30)
+    except Exception as e: verdict(False, 'no kernel_info reply in 30 s ' + when)
+    if r['content'].get('status') != 'ok': verdict(False, 'kernel_info answered %s %s' % (r['content'].get('status'), when))
+    st, out = run(kc, "%%snobol4\n OUTPUT = 'alive'")
+    if st != 'ok' or out != 'alive\n': verdict(False, 'a one-line cell %s answered %r %r' % (when, st, out))
+def stdin_request(kc, t):
+    end = time.time() + t
+    while time.time() < end:
+        try:
+            if kc.get_stdin_msg(timeout=0.5)['msg_type'] == 'input_request': return True
+        except queue.Empty: pass
+    return False
+def shell_reply(kc, mid, t):
+    end = time.time() + t
+    while time.time() < end:
+        try:
+            if kc.get_shell_msg(timeout=0.5)['parent_header'].get('msg_id') == mid: return True
+        except queue.Empty: pass
+    return False
 try:
-    why = attack(tmp)
-finally:
-    shutil.rmtree(tmp, ignore_errors=True)
-print("FAIL: " + why if why else "PASS: one interrupt while readln waits ends the cell, and the kernel answers kernel_info and a one-line cell")
-sys.exit(1 if why else 0)
+    km, kc = start()
+    alive(km, kc, 'at the start')
+    mid = kc.execute("%%Pascal\nprogram rd; var s: string; begin readln(s); writeln('got [', s, ']') end.", allow_stdin=True)
+    if not stdin_request(kc, 30): verdict(False, 'the Pascal cell never asked for a line of input')
+    time.sleep(1)
+    km.interrupt_kernel()
+    if not shell_reply(kc, mid, 30): verdict(False, 'the cell that waits for a line never ended after one interrupt: no execute_reply within 30 s')
+    alive(km, kc, 'after the interrupt of the readln')
+    st, out = run(kc, "%%Pascal\nprogram ok; begin writeln('ALIVE') end.")
+    if st != 'ok' or out != 'ALIVE\n': verdict(False, 'the one-line Pascal cell after the interrupt answered %r %r' % (st, out))
+    verdict(True, 'one interrupt while readln waits ends the cell, and the kernel answers kernel_info and a one-line cell')
+except SystemExit: raise
+except BaseException as e: verdict(False, 'the witness broke: %s: %s' % (type(e).__name__, e))
