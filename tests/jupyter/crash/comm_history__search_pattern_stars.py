@@ -20,7 +20,7 @@ def kill_all():
         except OSError: pass
     shutil.rmtree(SCRATCH, ignore_errors=True)
 def verdict(ok, why):
-    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why)
+    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why, flush=True)
     kill_all()
     os._exit(0 if ok else 1)
 def start(spec='scrip'):

@@ -9,7 +9,7 @@ SCRATCH = tempfile.mkdtemp(prefix='crash-', dir=os.path.join(ROOT, '.scratch') i
 P = subprocess.Popen([ROOT + '/scrip', '--dap'], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, start_new_session=True, cwd=SCRATCH)
 BUF, MSGS, SEQ = [b''], [], [0]
 def verdict(ok, why):
-    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why)
+    print(('PASS ' if ok else 'FAIL ') + NAME + ': ' + why, flush=True)
     try: os.killpg(P.pid, signal.SIGKILL)
     except OSError: pass
     try: P.kill()
