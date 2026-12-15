@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # lsp_protocol: a document whose check never ends in reasonable time ($define chains that double at each step, 2^25 words) kept the single-threaded server
 # inside the check for its 30 s CPU limit and then again for the next check of the same message: no reply within 30 s. A message's checks are bounded as a whole
-# (20 s) and the stopped check is answered as a refusal, cached so that the next request of the document does not run it again.
+# (15 s) and the stopped check is answered as a refusal, cached so that the next request of the document does not run it again.
 
 # Run: python3 -P THIS_FILE ROOT
 import json, os, select, shutil, signal, subprocess, sys, tempfile, time

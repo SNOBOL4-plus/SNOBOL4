@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # lsp_protocol: a client that opens thousands of documents in one burst and then asks for something: the server ran the diagnostics check of every opened document
-# (about 50 ms each) before it answered the request, so the request got no reply within 30 s. The flush before a request is bounded (5 s) and the rest stay pending.
+# (about 50 ms each) before it answered the request, so the request got no reply within 30 s. The flush before a request is bounded (4 s) and the rest stay pending.
 # Run: python3 -P THIS_FILE ROOT
 import json, os, select, shutil, signal, subprocess, sys, tempfile, time
 ROOT = os.path.abspath(sys.argv[1])
