@@ -4,6 +4,8 @@
 # kernel's ROUTERs set no ZMQ_ROUTER_HANDOVER, so the newer peer was never answered: (1) a second client beside a live one got no
 # kernel_info on shell or control; (2) a client that came after one that left in the middle of a cell could interrupt it on control, but
 # shell, and so every later cell, was never answered again. ipykernel sets the option; now the kernel does too.
+# A kernel_info reply is told by its msg_type as well as its parent id: every km.client() has the manager's session id and its own counter from 1, so the id of a
+# later client's request equals that of an earlier client's, and the interrupted cell's execute_reply (delivered to the newest holder of the identity) answers to it.
 # Run: python3 -P THIS_FILE ROOT
 import os, sys, time, signal, shutil, subprocess, tempfile
 ROOT = os.path.abspath(sys.argv[1])
@@ -55,8 +57,15 @@ def run(kc, code, timeout=30):
     return r['content']['status'], ''.join(out)
 def alive(km, kc, when):
     if not km.is_alive(): verdict(False, 'the kernel process died ' + when)
-    try: r = kc.kernel_info(reply=True, timeout=30)
-    except Exception as e: verdict(False, 'no kernel_info reply in 30 s ' + when)
+    m = kc.session.msg('kernel_info_request', {})
+    kc.shell_channel.send(m)
+    r = None
+    end = time.time() + 30
+    while time.time() < end and r is None:
+        try: g = kc.get_shell_msg(timeout=1)
+        except Exception: continue
+        if g['parent_header'].get('msg_id') == m['header']['msg_id'] and g['msg_type'] == 'kernel_info_reply': r = g
+    if r is None: verdict(False, 'no kernel_info reply in 30 s ' + when)
     if r['content'].get('status') != 'ok': verdict(False, 'kernel_info answered %s %s' % (r['content'].get('status'), when))
     st, out = run(kc, "%%snobol4\n OUTPUT = 'alive'")
     if st != 'ok' or out != 'alive\n': verdict(False, 'a one-line cell %s answered %r %r' % (when, st, out))
@@ -67,7 +76,7 @@ def info(kc, chan, t=10):
     while time.time() < end:
         try: r = chan.get_msg(timeout=0.5)
         except Exception: continue
-        if r['parent_header'].get('msg_id') == m['header']['msg_id']: return True
+        if r['parent_header'].get('msg_id') == m['header']['msg_id'] and r['msg_type'] == 'kernel_info_reply': return True
     return False
 def drain(kc):
     while True:
