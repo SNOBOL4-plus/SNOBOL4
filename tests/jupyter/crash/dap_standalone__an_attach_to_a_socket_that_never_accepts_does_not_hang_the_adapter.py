@@ -15,6 +15,7 @@ def verdict(ok, why):
     try: P.kill()
     except OSError: pass
     shutil.rmtree(SCRATCH, ignore_errors=True)
+    sys.stdout.flush()
     os._exit(0 if ok else 1)
 def send(cmd, args=None):
     SEQ[0] += 1
