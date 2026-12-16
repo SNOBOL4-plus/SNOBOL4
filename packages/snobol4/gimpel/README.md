@@ -13,6 +13,8 @@ files. The form spells all its `-INCLUDE` targets and `INPUT` file names in lowe
 on a case-sensitive file system. Each file is the form's bytes with CR and ^Z dropped, and differs from it only where
 `EDITS.tsv` declares, in one of three classes checked mechanically by a mechanical check kept with the project's tooling:
 
+THE NOTICE (Lon 2026-12-16: "Add the notice to each Gimpel program." / "Make sure to put the notice at the TOP of each file."): every one of the 145 Gimpel files (the 135 libraries in `corpus/include`, `stringou.inc` and `resoluti.inc` among them, and the 10 programs here) opens with Catspaw's copyright and permission notice from the distribution's `README.TXT`, as eleven `*` comment lines. Every line of a file stands eleven lines lower than in the form, so an answer that quotes a library's line (`dextern.inc(11)`, now 22) is to be cut again (Lon: "It matters not that the ref files are wrong. we will fix them later.").
+
 | class | file | lines | why |
 |---|---|---|---|
 | `RESERVED_UPPER` | `infinip.spt` | 14 lines, 24 tokens | the form writes reserved words, its closing `end` and its `-include` lower-case; `sbl -bf` and SCRIP fold no case, and `sbl -bf` skips a lower-case `-include` outright (measured: the first call dies ERROR 022) |
