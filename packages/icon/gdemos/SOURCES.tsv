@@ -1,4 +1,4 @@
-# SOURCES.tsv -- gdemos: each program, its path in Peter Lane's repository https://codeberg.org/peterlane/icon-examples at commit 01ae5dc (2025-01-31), read from the checkout /home/resources/icon-demos/peterlane-icon-examples
+# SOURCES.tsv -- gdemos: each program, its path in Peter Lane's repository https://codeberg.org/peterlane/icon-examples at commit 01ae5dc (2025-01-31), read from the checkout /home/packages/icon/icon-demos/peterlane-icon-examples
 file	upstream_path	commit
 hello.icn	vidgets/hello.icn	01ae5dc
 barchart-eg.icn	vidgets/barchart-eg.icn	01ae5dc

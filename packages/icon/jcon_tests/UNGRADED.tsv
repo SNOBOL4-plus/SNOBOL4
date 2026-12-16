@@ -16,7 +16,7 @@
 # and still wrong in a way worth keeping: toby's oracle was never SLOW, it was WRONG (Arizona's `to` wraps past
 # 9223372036854775807 and never stops), and a cap cannot tell a defect from a long run. Do not re-add them.
 # ⛔⭐ 2026-09-10 hq_P (ceo CEO-487): geddump htprep prepro ARRIVED HERE FROM UNGRADABLE.tsv, where they sat as
-# ORACLE_REFUSES.  The refusal was real and was OF OUR OWN FILE: each differs from its /home/resources/jcon-master
+# ORACLE_REFUSES.  The refusal was real and was OF OUR OWN FILE: each differs from its /home/packages/icon/jcon-master
 # upstream ONLY by semicolons our 826-file conversion appended, upstream compiles rc=0 under the same icont, and
 # its output matches the vendored .std BYTE-FOR-BYTE -- so no .std re-cut is owed and the whole task is to
 # re-vendor.  ⛔ A wrong UNGRADABLE hides work forever (lib_inventory.sh's tie-break); these three hid a one-sed

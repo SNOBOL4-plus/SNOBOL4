@@ -4,7 +4,7 @@ Lon, 2026-10-09 (CEO-1583): *"A theorem prover or LEAN thing would be a neat dem
 
 leanCoP is Jens Otten's lean connection prover for classical first-order logic
 (<http://www.leancop.de>). `leancop.pl` is the leanCoP 2.1 distribution
-(`/home/resources/prolog-demos/provers/leancop21`) in one file — `def_mm.pl`,
+(`/home/packages/prolog/prolog-demos/provers/leancop21`) in one file — `def_mm.pl`,
 `leancop21_swi.pl`, `leancop_proof.pl`, `leancop_equal/2` from `leancop_tptp2.pl`
 and `output_result/5` from `leancop_main.pl` — with a driver that reads
 `problem(Name, Formula)` terms from standard input and proves each with leanCoP's

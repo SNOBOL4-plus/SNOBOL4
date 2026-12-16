@@ -1,4 +1,4 @@
 root	/home/packages/icon/icon_group
-origin	the icon-group mailing list archive the Icon Project kept on its FTP server (ftp.cs.arizona.edu/icon/newsgrp; here /home/resources/icon-demos/arizona-ftp-newsgrp), cut by the miner (MINED.tsv) and given semicolons (CONVERSION-PROOF.tsv)
+origin	the icon-group mailing list archive the Icon Project kept on its FTP server (ftp.cs.arizona.edu/icon/newsgrp; here /home/packages/icon/icon-demos/arizona-ftp-newsgrp), cut by the miner (MINED.tsv) and given semicolons (CONVERSION-PROOF.tsv)
 version	as mined 2026-11-14; moved out of the public corpus 2026-12-16
 licence	none stated: each program is its poster's, sent to a mailing list (1983-2003); read in place, never hosted (Lon 2026-12-16: "Move out the icon_group into /home/packages folder.")

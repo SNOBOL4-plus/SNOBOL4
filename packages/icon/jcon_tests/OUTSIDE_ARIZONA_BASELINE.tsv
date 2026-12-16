@@ -38,7 +38,7 @@
 # ⛔⭐⭐ THE CONTROL ARM THESE THREE ROWS LACKED, AND IT REVERSED ALL THREE (hq_P 2026-09-10, on ceo CEO-487;
 # the ceo measured geddump and htprep, hq_P measured prepro and found it the same class rather than the
 # exception the ruling made of it).  geddump, htprep and prepro were ruled ORACLE_REFUSES on a real, correctly
-# quoted icont refusal -- and the refusal was OF OUR OWN FILE.  Each differs from its /home/resources/jcon-master
+# quoted icont refusal -- and the refusal was OF OUR OWN FILE.  Each differs from its /home/packages/icon/jcon-master
 # upstream ONLY by semicolons our 826-file conversion appended; upstream compiles rc=0 under the same icont,
 # runs clean, and its output matches the vendored .std BYTE-FOR-BYTE.  So all three leave UNGRADABLE (a ruling
 # nobody owes work on) for UNGRADED/NEEDS_VENDORED_SOURCE (work owed), and they return to the graded

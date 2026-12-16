@@ -5,7 +5,7 @@ Peter Lane's Icon tools (https://codeberg.org/peterlane/icon-tools, commit f5dd5
 helpers for vimwiki pages. They link Lane's libraries (`options_parser`, `icon_lexer`, from the sibling `pcl`) and `strings` (the sibling `ipl`).
 
 All four Icon files were given the semicolons SCRIP Icon requires by `util_icon_semicolons.py`, in place under
-`/home/resources/icon-demos/peterlane-icon-tools` and copied here, each proved same-code by the stock Arizona translator
+`/home/packages/icon/icon-demos/peterlane-icon-tools` and copied here, each proved same-code by the stock Arizona translator
 (`CONVERSION-PROOF.tsv`; `/home/resources/progress/handoffs/grader-2026-11-16/icon_convert_prove.py`).
 
 Each tool is run on its own source, so no input of ours was needed: `icontags -o tags icontags.icn` and `icondoc -d . icondoc.icn`

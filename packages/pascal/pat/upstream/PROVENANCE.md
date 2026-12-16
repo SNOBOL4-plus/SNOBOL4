@@ -1,6 +1,6 @@
 # pat/upstream -- the distribution's own files that grade nothing here
 
-Source: `/home/resources/Pascal-P5/standard_tests/` (Pascal-P5 version 1.4.x, the ISO 7185 conformance programs; vendored 2026-09-03 by hq_T,
+Source: `/home/packages/pascal/Pascal-P5/standard_tests/` (Pascal-P5 version 1.4.x, the ISO 7185 conformance programs; vendored 2026-09-03 by hq_T,
 copied verbatim; no VCS metadata upstream, the version is the one the `.cmp` files print). See `../README.md` for the package.
 
 Moved here on 2026-11-11 by the coo (COO-502 (g), CIO-115), each file at the path it had in the package, when the package took the files form

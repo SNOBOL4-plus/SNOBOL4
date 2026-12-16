@@ -1,7 +1,7 @@
 # `corpus/benchmarks/raku/` — SCRIP-relevant kernels from raku-bench
 
 Imported per Lon's order 2026-08-27 ("ensure we have a copy in our corpus for all in which would not
-violate license agreement"), row `corpus-import-raku-bench`. Source drop: `/home/resources/raku-bench/`
+violate license agreement"), row `corpus-import-raku-bench`. Source drop: `/home/packages/raku/raku-bench/`
 (perl6-bench), a checkout of **japhb/raku-bench**, `github.com/japhb/raku-bench`, HEAD
 `7cacc587106f16fd299bcbe7e47c90ca019fd8e5` (2021-03-22).
 

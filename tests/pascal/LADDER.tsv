@@ -7,7 +7,7 @@
 # third-party domain with no ISO 7185 content at all. Not followed past that second redirect. Fell back to
 # this environment's OWN already-vendored copy instead, exactly as hq_P authorized ("if it does not carry
 # the section list usably, fetch elsewhere and say where"):
-#   SOURCE: /home/resources/Pascal-P5/doc/iso7185.html -- "ISO 7185:1990" "(C)ISO/IEC 1991", vendored
+#   SOURCE: /home/packages/pascal/Pascal-P5/doc/iso7185.html -- "ISO 7185:1990" "(C)ISO/IEC 1991", vendored
 #   locally alongside the Pascal-P5 compiler distribution (not fetched today; already present on disk).
 #   Section 6 "Requirements" table of contents read directly from that file's own <h2>Table of contents</h2>
 #   (lines 74-222 of that file, sec 6.1 Lexical tokens .. 6.10 Programs), 2026-09-03.

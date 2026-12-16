@@ -1,6 +1,6 @@
 # prolog_projog
 
-Projog's own Prolog test scripts, the folder `src/test/prolog` of Projog (github.com/s-webber/projog, checkout `/home/resources/prologs/projog`, commit 21871d7, 2026-09-05), under the Apache License 2.0 (`LICENSE.projog`). There are 118 scripts holding 748 queries, in six folders:
+Projog's own Prolog test scripts, the folder `src/test/prolog` of Projog (github.com/s-webber/projog, checkout `/home/packages/prolog/prologs/projog`, commit 21871d7, 2026-09-05), under the Apache License 2.0 (`LICENSE.projog`). There are 118 scripts holding 748 queries, in six folders:
 - `concepts`: arithmetic, lists, unification, term comparison, I/O, getting started.
 - `miscellaneous`: 67 numbered regression scripts.
 - `udp`: user-defined predicates; clause order, cut, assert and retract.

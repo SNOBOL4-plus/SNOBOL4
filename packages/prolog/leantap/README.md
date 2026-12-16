@@ -5,7 +5,7 @@ prover around: the original leanTAP program is only about 12 lines of Prolog"), 
 Pelletier problems and Overbeek's), each with the variable limit the authors give it. https://www.uni-koblenz.de/~beckert/leantap/
 
 NOT HOSTED: the distribution states no licence, so its four files (`leantap.pl`, `nnf.pl`, `unify.pl`, `leantest.pl`) are read in place from
-`/home/resources/prolog-demos/provers/leantap`, by their full path.
+`/home/packages/prolog/prolog-demos/provers/leantap`, by their full path.
 
 ONE DRIVER A FORMULA, OURS: `fml_NAME.pl` loads the three modules, takes the formula NAME from the test data, puts it in negation normal form
 with leanTAP's own `nnf/2`, gives it to `prove/2` at the stated limit, and writes `NAME proved` or `NAME not proved`. leanTAP's own driver,

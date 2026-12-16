@@ -5,7 +5,7 @@
 under Lon's 2026-09-03 ruling ("100% means 100% of the industry standard language") it is **the Pascal
 denominator**, beside `fpc_tests`.
 
-**Provenance.** Copied verbatim, no edits, from `/home/resources/Pascal-P5/standard_tests/` on the build
+**Provenance.** Copied verbatim, no edits, from `/home/packages/pascal/Pascal-P5/standard_tests/` on the build
 box, 2026-09-03, by hq_T. Upstream: the Pascal-P5 distribution (Scott A. Moore / the Pascal-P family,
 descended from the Zurich Pascal-P compilers). Licence: see `doc/the_p5_compiler.docx` § "licensing" in the
 Pascal-P5 distribution — `LICENSE` in that tree is a pointer to it, not the text.

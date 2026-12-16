@@ -1,7 +1,7 @@
 # uni_xml
 
 UniXml: the W3C XML conformance suite (the OASIS and NIST collection of 2001-03-15, `xmlconf/`, as Unicon ships it in
-`/home/resources/icon-demos/unicon-git/uni/xml/xmlconf.tar.gz`) parsed by Unicon's own xml package (`lib/`, the 31 files of `uni/xml`
+`/home/packages/icon/icon-demos/unicon-git/uni/xml/xmlconf.tar.gz`) parsed by Unicon's own xml package (`lib/`, the 31 files of `uni/xml`
 that declare `package xml`: the parser, the document tree, the DTD declarations and the formatters). 1672 documents are graded: 915 of
 IBM's, 338 of James Clark's `xmltest`, 315 of OASIS's and 104 of Sun's, each family in its `valid`, `invalid` and `not-wf` folders. The
 collection's own statements are `xmlconf/readme.html` and `xmlconf/xmltest/readme.html`; Unicon's licence is `COPYING.unicon`.

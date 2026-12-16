@@ -1,4 +1,4 @@
 root	/home/packages/prolog/art_of_prolog/pl
 origin	the CMU AI Repository, lang/prolog/bookcode/aop (aop.tgz; its 0.doc names the origin ftp.cwru.edu:/ArtOfProlog/): the programs of Sterling and Shapiro, The Art of Prolog, 2nd edition, MIT Press 1994, unpacked once to /home/packages/prolog/art_of_prolog/pl: its 206 files, each unchanged under its own name with .pl added, flat (the archive holds them by chapter); that folder is the one copy on this box
-version	as held in /home/resources/prolog-demos/cmu-prolog-bookcode/aop/aop.tgz (0.doc states no version)
+version	as held in /home/packages/prolog/prolog-demos/cmu-prolog-bookcode/aop/aop.tgz (0.doc states no version)
 licence	none stated (0.doc: Copying is blank; no notice in any file); no program of it is stored in the corpus

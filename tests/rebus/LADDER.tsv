@@ -3,7 +3,7 @@
 # suite, so the REFERENCE censused into this ladder IS the standard and the ladder green to its top IS
 # the score (ceo, row rebus-ladder-top-rung-census-from-the-rebus-report-is-the-score).
 #
-# SOURCE OF THE CENSUS: Griswold, "Rebus" TR 84-9 (/home/resources/REBUS tr84_9.pdf) — its construct
+# SOURCE OF THE CENSUS: Griswold, "Rebus" TR 84-9 (/home/documentation/REBUS tr84_9.pdf) — its construct
 # table as already extracted into .github/GOAL-REBUS-100.md § THE MODEL, plus that file's native-frontend
 # rung list RB-1..RB-14. Rebus is goal-directed like Icon with SNOBOL4-style pattern primitives, so the
 # order below runs value -> control -> procedure -> data -> generator -> pattern, which is report order.

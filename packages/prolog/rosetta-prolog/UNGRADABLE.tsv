@@ -1,204 +1,204 @@
 # UNGRADABLE.tsv -- rosetta-prolog: the shipped Rosetta solutions the oracle (swipl -q) cannot give one ground truth for (it refuses
 # them, or answers differently on two runs). name<TAB>CLASS<TAB>evidence, measured by util_build_package_suite.py --twice (2026-10-09).
-24-game-solve-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/24-game-Solve/Prolog/24-game-solve-2.pro:1: Initialization go
-24-game.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/24-game/Prolog/24-game.pro:1: Initialization goal raised exce
-a_b-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/A+B/Prolog/a+b-2.pro:1:
-abc-problem-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/ABC-problem/Prolog/abc-problem-2.pro:1:
-abc-problem-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/ABC-problem/Prolog/abc-problem-3.pro:1:
-accumulator-factory.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Accumulator-factory/Prolog/accumulator-factory.pro:1:
-amicable-pairs-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Amicable-pairs/Prolog/amicable-pairs-2.pro:1:
-anonymous-recursion.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Anonymous-recursion/Prolog/anonymous-recursion.pro:1:
-apply-a-callback-to-an-array.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Apply-a-callback-to-an-array/Prolog/apply-a-callback-to-an-ar
-arbitrary-precision-integers-included--2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Arbitrary-precision-integers-included-/Prolog/arbitrary-pre
-arithmetic-geometric-mean.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Arithmetic-geometric-mean/Prolog/arithmetic-geometric-mean.
-arithmetic-integer-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Arithmetic-Integer/Prolog/arithmetic-integer-2.pro:1:
-array-concatenation.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Array-concatenation/Prolog/array-concatenation.pro:1:
-array-length.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Array-length/Prolog/array-length.pro:1:0: Syntax error: Opera
-associative-array-creation.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Associative-array-Creation/Prolog/associative-array-creatio
-associative-array-iteration-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iteratio
-associative-array-iteration-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
-associative-array-iteration-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
-associative-array-iteration-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
-balanced-ternary-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Balanced-ternary/Prolog/balanced-ternary-3.pro:6:
-barnsley-fern.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Barnsley-fern/Prolog/barnsley-fern.pro:5:
+24-game-solve-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/24-game-Solve/Prolog/24-game-solve-2.pro:1: Initialization go
+24-game.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/24-game/Prolog/24-game.pro:1: Initialization goal raised exce
+a_b-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/A+B/Prolog/a+b-2.pro:1:
+abc-problem-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/ABC-problem/Prolog/abc-problem-2.pro:1:
+abc-problem-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/ABC-problem/Prolog/abc-problem-3.pro:1:
+accumulator-factory.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Accumulator-factory/Prolog/accumulator-factory.pro:1:
+amicable-pairs-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Amicable-pairs/Prolog/amicable-pairs-2.pro:1:
+anonymous-recursion.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Anonymous-recursion/Prolog/anonymous-recursion.pro:1:
+apply-a-callback-to-an-array.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Apply-a-callback-to-an-array/Prolog/apply-a-callback-to-an-ar
+arbitrary-precision-integers-included--2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Arbitrary-precision-integers-included-/Prolog/arbitrary-pre
+arithmetic-geometric-mean.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Arithmetic-geometric-mean/Prolog/arithmetic-geometric-mean.
+arithmetic-integer-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Arithmetic-Integer/Prolog/arithmetic-integer-2.pro:1:
+array-concatenation.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Array-concatenation/Prolog/array-concatenation.pro:1:
+array-length.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Array-length/Prolog/array-length.pro:1:0: Syntax error: Opera
+associative-array-creation.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Associative-array-Creation/Prolog/associative-array-creatio
+associative-array-iteration-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iteratio
+associative-array-iteration-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
+associative-array-iteration-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
+associative-array-iteration-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Associative-array-Iteration/Prolog/associative-array-iterat
+balanced-ternary-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Balanced-ternary/Prolog/balanced-ternary-3.pro:6:
+barnsley-fern.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Barnsley-fern/Prolog/barnsley-fern.pro:5:
 best-shuffle-2.pl	NONDETERMINISTIC	swipl -q answers differently on two runs (time, randomness or addresses in its output)
-binary-strings.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Binary-strings/Prolog/binary-strings.pro:2:
-bitmap-bresenhams-line-algorithm.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Bitmap-Bresenhams-line-algorithm/Prolog/bitmap-bresenhams-lin
-bitmap-write-a-ppm-file-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Bitmap-Write-a-PPM-file/Prolog/bitmap-write-a-ppm-file-2.pro:
-boolean-values.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Boolean-values/Prolog/boolean-values.pro:1:
-box-the-compass-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Box-the-compass/Prolog/box-the-compass-3.pro:1:
-brace-expansion-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Brace-expansion/Prolog/brace-expansion-2.pro:1:
-bulls-and-cows.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Bulls-and-cows/Prolog/bulls-and-cows.pro:1:
-call-a-foreign-language-function-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
-call-a-foreign-language-function-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
-call-a-foreign-language-function-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
-call-a-foreign-language-function-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
-catamorphism-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Catamorphism/Prolog/catamorphism-1.pro:1:
-check-that-file-exists.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Check-that-file-exists/Prolog/check-that-file-exists.pro:1:
-chemical-calculator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Chemical-calculator/Prolog/chemical-calculator-2.pro:1:
-circular-primes.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Circular-primes/Prolog/circular-primes.pro:1:
-closures-value-capture.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Closures-Value-capture/Prolog/closures-value-capture.pro:1:
-collections-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Collections/Prolog/collections-1.pro:2:
-collections-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Collections/Prolog/collections-2.pro:2:
-combinations-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Combinations/Prolog/combinations-3.pro:3:2: Syntax error: Ope
-comma-quibbling-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Comma-quibbling/Prolog/comma-quibbling-2.pro:1:
-compound-data-type-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Compound-data-type/Prolog/compound-data-type-2.pro:1:
-constrained-random-points-on-a-circle.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Constrained-random-points-on-a-circle/Prolog/constrained-rand
-copy-a-string.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Copy-a-string/Prolog/copy-a-string.pro:1:
-copy-stdin-to-stdout-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Copy-stdin-to-stdout/Prolog/copy-stdin-to-stdout-1.pro:2: Ini
-copy-stdin-to-stdout-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Copy-stdin-to-stdout/Prolog/copy-stdin-to-stdout-2.pro:1:25:
-count-occurrences-of-a-substring-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Count-occurrences-of-a-substring/Prolog/count-occurrences-o
-create-an-html-table-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Create-an-HTML-table/Prolog/create-an-html-table-1.pro:7:5: S
-create-an-html-table-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Create-an-HTML-table/Prolog/create-an-html-table-2.pro:7:8: S
-csv-to-html-translation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/CSV-to-HTML-translation/Prolog/csv-to-html-translation-2.pro:
-csv-to-html-translation-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/CSV-to-HTML-translation/Prolog/csv-to-html-translation-4.pro:
-decision-tables-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Decision-tables/Prolog/decision-tables-2.pro:1:
-decorate-sort-undecorate-idiom-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Decorate-sort-undecorate-idiom/Prolog/decorate-sort-undecor
-determine-if-a-string-is-numeric-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Determine-if-a-string-is-numeric/Prolog/determine-if-a-string
-dining-philosophers.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Dining-philosophers/Prolog/dining-philosophers.pro:66:
-draw-a-cuboid.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Draw-a-cuboid/Prolog/draw-a-cuboid.pro:18:18: Syntax error: O
-dynamic-variable-names-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Dynamic-variable-names/Prolog/dynamic-variable-names-2.pro:1:
-equilibrium-index-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Equilibrium-index/Prolog/equilibrium-index-2.pro:1:
-ethiopian-multiplication-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Ethiopian-multiplication/Prolog/ethiopian-multiplication-2.pr
-execute-a-markov-algorithm-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Execute-a-Markov-algorithm/Prolog/execute-a-markov-algorithm-
-execute-a-markov-algorithm-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Execute-a-Markov-algorithm/Prolog/execute-a-markov-algorithm-
-exponentiation-operator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Exponentiation-operator/Prolog/exponentiation-operator-2.pro:
-exponentiation-operator-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Exponentiation-operator/Prolog/exponentiation-operator-3.pro:
-factorial-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-3.pro:9:24: Syntax error: Illegal
-factorial-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-4.pro:1:
-factorial-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-5.pro:1:
-fibonacci-sequence-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-2.pro:1:
-fibonacci-sequence-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-4.pro:1:
-fibonacci-sequence-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-5.pro:1:
-fibonacci-sequence-6.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-6.pro:1:
-fibonacci-sequence-8.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-8.pro:1:
-filter-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Filter/Prolog/filter-2.pro:1:
-filter-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Filter/Prolog/filter-3.pro:1:
-filter-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Filter/Prolog/filter-4.pro:1:
-filter-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Filter/Prolog/filter-5.pro:1:
-first-class-functions.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/First-class-functions/Prolog/first-class-functions.pro:1:
-fizzbuzz-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/FizzBuzz/Prolog/fizzbuzz-4.pro:7:
-function-composition.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Function-composition/Prolog/function-composition.pro:1:
-galton-box-animation.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Galton-box-animation/Prolog/galton-box-animation.pro:12:13: S
-general-fizzbuzz-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/General-FizzBuzz/Prolog/general-fizzbuzz-3.pro:1:
-generate-chess960-starting-position-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Generate-Chess960-starting-position/Prolog/generate-chess96
-generic-swap.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Generic-swap/Prolog/generic-swap.pro:3:
-greatest-element-of-a-list-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Greatest-element-of-a-list/Prolog/greatest-element-of-a-lis
-guess-the-number-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Guess-the-number/Prolog/guess-the-number-2.pro:1:
-guess-the-number-with-feedback-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Guess-the-number-With-feedback/Prolog/guess-the-number-with-f
-guess-the-number-with-feedback-player--2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Guess-the-number-With-feedback-player-/Prolog/guess-the-numbe
-gui-component-interaction.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/GUI-component-interaction/Prolog/gui-component-interaction.pr
-gui-enabling-disabling-of-controls.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/GUI-enabling-disabling-of-controls/Prolog/gui-enabling-disabl
-hailstone-sequence-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hailstone-sequence/Prolog/hailstone-sequence-2.pro:1:
-happy-numbers-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Happy-numbers/Prolog/happy-numbers-2.pro:1:
-harshad-or-niven-series.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Harshad-or-Niven-series/Prolog/harshad-or-niven-series.pro:1:
-hash-from-two-arrays.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hash-from-two-arrays/Prolog/hash-from-two-arrays.pro:14:0: Sy
-hello-world-graphical-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hello-world-Graphical/Prolog/hello-world-graphical-1.pro:1:6:
-hello-world-graphical-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hello-world-Graphical/Prolog/hello-world-graphical-2.pro:6:8:
-hello-world-line-printer.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hello-world-Line-printer/Prolog/hello-world-line-printer.pro:
-honeycombs.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Honeycombs/Prolog/honeycombs.pro:5:41: Syntax error: Operator
-horners-rule-for-polynomial-evaluation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Horners-rule-for-polynomial-evaluation/Prolog/horners-rule-
-horners-rule-for-polynomial-evaluation-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Horners-rule-for-polynomial-evaluation/Prolog/horners-rule-fo
+binary-strings.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Binary-strings/Prolog/binary-strings.pro:2:
+bitmap-bresenhams-line-algorithm.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Bitmap-Bresenhams-line-algorithm/Prolog/bitmap-bresenhams-lin
+bitmap-write-a-ppm-file-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Bitmap-Write-a-PPM-file/Prolog/bitmap-write-a-ppm-file-2.pro:
+boolean-values.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Boolean-values/Prolog/boolean-values.pro:1:
+box-the-compass-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Box-the-compass/Prolog/box-the-compass-3.pro:1:
+brace-expansion-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Brace-expansion/Prolog/brace-expansion-2.pro:1:
+bulls-and-cows.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Bulls-and-cows/Prolog/bulls-and-cows.pro:1:
+call-a-foreign-language-function-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
+call-a-foreign-language-function-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
+call-a-foreign-language-function-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
+call-a-foreign-language-function-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Call-a-foreign-language-function/Prolog/call-a-foreign-langua
+catamorphism-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Catamorphism/Prolog/catamorphism-1.pro:1:
+check-that-file-exists.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Check-that-file-exists/Prolog/check-that-file-exists.pro:1:
+chemical-calculator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Chemical-calculator/Prolog/chemical-calculator-2.pro:1:
+circular-primes.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Circular-primes/Prolog/circular-primes.pro:1:
+closures-value-capture.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Closures-Value-capture/Prolog/closures-value-capture.pro:1:
+collections-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Collections/Prolog/collections-1.pro:2:
+collections-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Collections/Prolog/collections-2.pro:2:
+combinations-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Combinations/Prolog/combinations-3.pro:3:2: Syntax error: Ope
+comma-quibbling-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Comma-quibbling/Prolog/comma-quibbling-2.pro:1:
+compound-data-type-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Compound-data-type/Prolog/compound-data-type-2.pro:1:
+constrained-random-points-on-a-circle.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Constrained-random-points-on-a-circle/Prolog/constrained-rand
+copy-a-string.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Copy-a-string/Prolog/copy-a-string.pro:1:
+copy-stdin-to-stdout-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Copy-stdin-to-stdout/Prolog/copy-stdin-to-stdout-1.pro:2: Ini
+copy-stdin-to-stdout-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Copy-stdin-to-stdout/Prolog/copy-stdin-to-stdout-2.pro:1:25:
+count-occurrences-of-a-substring-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Count-occurrences-of-a-substring/Prolog/count-occurrences-o
+create-an-html-table-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Create-an-HTML-table/Prolog/create-an-html-table-1.pro:7:5: S
+create-an-html-table-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Create-an-HTML-table/Prolog/create-an-html-table-2.pro:7:8: S
+csv-to-html-translation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/CSV-to-HTML-translation/Prolog/csv-to-html-translation-2.pro:
+csv-to-html-translation-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/CSV-to-HTML-translation/Prolog/csv-to-html-translation-4.pro:
+decision-tables-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Decision-tables/Prolog/decision-tables-2.pro:1:
+decorate-sort-undecorate-idiom-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Decorate-sort-undecorate-idiom/Prolog/decorate-sort-undecor
+determine-if-a-string-is-numeric-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Determine-if-a-string-is-numeric/Prolog/determine-if-a-string
+dining-philosophers.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Dining-philosophers/Prolog/dining-philosophers.pro:66:
+draw-a-cuboid.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Draw-a-cuboid/Prolog/draw-a-cuboid.pro:18:18: Syntax error: O
+dynamic-variable-names-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Dynamic-variable-names/Prolog/dynamic-variable-names-2.pro:1:
+equilibrium-index-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Equilibrium-index/Prolog/equilibrium-index-2.pro:1:
+ethiopian-multiplication-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Ethiopian-multiplication/Prolog/ethiopian-multiplication-2.pr
+execute-a-markov-algorithm-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Execute-a-Markov-algorithm/Prolog/execute-a-markov-algorithm-
+execute-a-markov-algorithm-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Execute-a-Markov-algorithm/Prolog/execute-a-markov-algorithm-
+exponentiation-operator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Exponentiation-operator/Prolog/exponentiation-operator-2.pro:
+exponentiation-operator-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Exponentiation-operator/Prolog/exponentiation-operator-3.pro:
+factorial-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-3.pro:9:24: Syntax error: Illegal
+factorial-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-4.pro:1:
+factorial-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Factorial/Prolog/factorial-5.pro:1:
+fibonacci-sequence-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-2.pro:1:
+fibonacci-sequence-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-4.pro:1:
+fibonacci-sequence-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-5.pro:1:
+fibonacci-sequence-6.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-6.pro:1:
+fibonacci-sequence-8.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Fibonacci-sequence/Prolog/fibonacci-sequence-8.pro:1:
+filter-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Filter/Prolog/filter-2.pro:1:
+filter-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Filter/Prolog/filter-3.pro:1:
+filter-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Filter/Prolog/filter-4.pro:1:
+filter-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Filter/Prolog/filter-5.pro:1:
+first-class-functions.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/First-class-functions/Prolog/first-class-functions.pro:1:
+fizzbuzz-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/FizzBuzz/Prolog/fizzbuzz-4.pro:7:
+function-composition.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Function-composition/Prolog/function-composition.pro:1:
+galton-box-animation.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Galton-box-animation/Prolog/galton-box-animation.pro:12:13: S
+general-fizzbuzz-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/General-FizzBuzz/Prolog/general-fizzbuzz-3.pro:1:
+generate-chess960-starting-position-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Generate-Chess960-starting-position/Prolog/generate-chess96
+generic-swap.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Generic-swap/Prolog/generic-swap.pro:3:
+greatest-element-of-a-list-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Greatest-element-of-a-list/Prolog/greatest-element-of-a-lis
+guess-the-number-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Guess-the-number/Prolog/guess-the-number-2.pro:1:
+guess-the-number-with-feedback-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Guess-the-number-With-feedback/Prolog/guess-the-number-with-f
+guess-the-number-with-feedback-player--2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Guess-the-number-With-feedback-player-/Prolog/guess-the-numbe
+gui-component-interaction.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/GUI-component-interaction/Prolog/gui-component-interaction.pr
+gui-enabling-disabling-of-controls.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/GUI-enabling-disabling-of-controls/Prolog/gui-enabling-disabl
+hailstone-sequence-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hailstone-sequence/Prolog/hailstone-sequence-2.pro:1:
+happy-numbers-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Happy-numbers/Prolog/happy-numbers-2.pro:1:
+harshad-or-niven-series.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Harshad-or-Niven-series/Prolog/harshad-or-niven-series.pro:1:
+hash-from-two-arrays.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hash-from-two-arrays/Prolog/hash-from-two-arrays.pro:14:0: Sy
+hello-world-graphical-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hello-world-Graphical/Prolog/hello-world-graphical-1.pro:1:6:
+hello-world-graphical-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hello-world-Graphical/Prolog/hello-world-graphical-2.pro:6:8:
+hello-world-line-printer.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hello-world-Line-printer/Prolog/hello-world-line-printer.pro:
+honeycombs.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Honeycombs/Prolog/honeycombs.pro:5:41: Syntax error: Operator
+horners-rule-for-polynomial-evaluation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Horners-rule-for-polynomial-evaluation/Prolog/horners-rule-
+horners-rule-for-polynomial-evaluation-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Horners-rule-for-polynomial-evaluation/Prolog/horners-rule-fo
 horners-rule-for-polynomial-evaluation-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: Prolog initialisation failed:
-hunt-the-wumpus.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Hunt-the-Wumpus/Prolog/hunt-the-wumpus.pro:49:
-increment-a-numerical-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Increment-a-numerical-string/Prolog/increment-a-numerical-s
-interactive-programming-repl-.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Interactive-programming-repl-/Prolog/interactive-programming-
-isbn13-check-digit-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-2.pro:1:
-isbn13-check-digit-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-3.pro:1:
-isbn13-check-digit-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-4.pro:1:
-josephus-problem-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Josephus-problem/Prolog/josephus-problem-2.pro:1:
-json-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/JSON/Prolog/json-1.pro:1:
-json-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/JSON/Prolog/json-2.pro:1:
-json-pointer-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/JSON-pointer/Prolog/json-pointer-2.pro:1:13: Syntax error: Op
-kaprekar-numbers.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Kaprekar-numbers/Prolog/kaprekar-numbers.pro:12:2: Syntax err
-langtons-ant.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Langtons-ant/Prolog/langtons-ant.pro:9:35: Syntax error: Oper
-last-letter-first-letter.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Last-letter-first-letter/Prolog/last-letter-first-letter.pro:
-last-list-item-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Last-list-item/Prolog/last-list-item-2.pro:1:
-last-list-item-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Last-list-item/Prolog/last-list-item-4.pro:1:
-leap-year-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Leap-year/Prolog/leap-year-2.pro:1:
-leap-year-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Leap-year/Prolog/leap-year-3.pro:1:
-literals-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-1.pro:1:38: Syntax err
-literals-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-2.pro:1:74: Syntax err
-literals-string-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-3.pro:1:
-literals-string-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-4.pro:2:
-literals-string-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-5.pro:1:
-literals-string-6.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-6.pro:3:30: Syntax err
-long-multiplication.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Long-multiplication/Prolog/long-multiplication.pro:1:
-longest-common-subsequence-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Longest-common-subsequence/Prolog/longest-common-subsequence-
-longest-common-subsequence-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Longest-common-subsequence/Prolog/longest-common-subsequence-
-loops-infinite.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Loops-Infinite/Prolog/loops-infinite.pro:1:
-loops-while-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Loops-While/Prolog/loops-while-2.pro:1:
-maze-solving.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Maze-solving/Prolog/maze-solving.pro:73:37: Syntax error: Ope
-menu-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Menu/Prolog/menu-2.pro:1:
-merge-and-aggregate-datasets-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Merge-and-aggregate-datasets/Prolog/merge-and-aggregate-datas
-metaprogramming-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Metaprogramming/Prolog/metaprogramming-2.pro:1:
-modular-arithmetic.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Modular-arithmetic/Prolog/modular-arithmetic.pro:1:
-monty-hall-problem.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Monty-Hall-problem/Prolog/monty-hall-problem.pro:1: Initializ
-munching-squares.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Munching-squares/Prolog/munching-squares.pro:4:16: Syntax err
-mutex-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Mutex/Prolog/mutex-1.pro:1:
-n-queens-problem-7.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/N-queens-problem/Prolog/n-queens-problem-7.pro:5:
-non-continuous-subsequences-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Non-continuous-subsequences/Prolog/non-continuous-subsequen
-old-russian-measure-of-length-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Old-Russian-measure-of-length/Prolog/old-russian-measure-of
-one-dimensional-cellular-automata.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/One-dimensional-cellular-automata/Prolog/one-dimensional-cell
-order-by-pair-comparisons-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Order-by-pair-comparisons/Prolog/order-by-pair-comparisons-
-parse-command-line-arguments-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Parse-command-line-arguments/Prolog/parse-command-line-argume
-partition-function-p.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Partition-function-P/Prolog/partition-function-p.pro:12:
-pascals-triangle-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Pascals-triangle/Prolog/pascals-triangle-2.pro:1:
-pascals-triangle-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Pascals-triangle/Prolog/pascals-triangle-4.pro:1:
+hunt-the-wumpus.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Hunt-the-Wumpus/Prolog/hunt-the-wumpus.pro:49:
+increment-a-numerical-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Increment-a-numerical-string/Prolog/increment-a-numerical-s
+interactive-programming-repl-.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Interactive-programming-repl-/Prolog/interactive-programming-
+isbn13-check-digit-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-2.pro:1:
+isbn13-check-digit-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-3.pro:1:
+isbn13-check-digit-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/ISBN13-check-digit/Prolog/isbn13-check-digit-4.pro:1:
+josephus-problem-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Josephus-problem/Prolog/josephus-problem-2.pro:1:
+json-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/JSON/Prolog/json-1.pro:1:
+json-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/JSON/Prolog/json-2.pro:1:
+json-pointer-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/JSON-pointer/Prolog/json-pointer-2.pro:1:13: Syntax error: Op
+kaprekar-numbers.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Kaprekar-numbers/Prolog/kaprekar-numbers.pro:12:2: Syntax err
+langtons-ant.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Langtons-ant/Prolog/langtons-ant.pro:9:35: Syntax error: Oper
+last-letter-first-letter.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Last-letter-first-letter/Prolog/last-letter-first-letter.pro:
+last-list-item-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Last-list-item/Prolog/last-list-item-2.pro:1:
+last-list-item-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Last-list-item/Prolog/last-list-item-4.pro:1:
+leap-year-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Leap-year/Prolog/leap-year-2.pro:1:
+leap-year-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Leap-year/Prolog/leap-year-3.pro:1:
+literals-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-1.pro:1:38: Syntax err
+literals-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-2.pro:1:74: Syntax err
+literals-string-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-3.pro:1:
+literals-string-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-4.pro:2:
+literals-string-5.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-5.pro:1:
+literals-string-6.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Literals-String/Prolog/literals-string-6.pro:3:30: Syntax err
+long-multiplication.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Long-multiplication/Prolog/long-multiplication.pro:1:
+longest-common-subsequence-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Longest-common-subsequence/Prolog/longest-common-subsequence-
+longest-common-subsequence-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Longest-common-subsequence/Prolog/longest-common-subsequence-
+loops-infinite.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Loops-Infinite/Prolog/loops-infinite.pro:1:
+loops-while-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Loops-While/Prolog/loops-while-2.pro:1:
+maze-solving.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Maze-solving/Prolog/maze-solving.pro:73:37: Syntax error: Ope
+menu-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Menu/Prolog/menu-2.pro:1:
+merge-and-aggregate-datasets-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Merge-and-aggregate-datasets/Prolog/merge-and-aggregate-datas
+metaprogramming-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Metaprogramming/Prolog/metaprogramming-2.pro:1:
+modular-arithmetic.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Modular-arithmetic/Prolog/modular-arithmetic.pro:1:
+monty-hall-problem.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Monty-Hall-problem/Prolog/monty-hall-problem.pro:1: Initializ
+munching-squares.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Munching-squares/Prolog/munching-squares.pro:4:16: Syntax err
+mutex-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Mutex/Prolog/mutex-1.pro:1:
+n-queens-problem-7.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/N-queens-problem/Prolog/n-queens-problem-7.pro:5:
+non-continuous-subsequences-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Non-continuous-subsequences/Prolog/non-continuous-subsequen
+old-russian-measure-of-length-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Old-Russian-measure-of-length/Prolog/old-russian-measure-of
+one-dimensional-cellular-automata.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/One-dimensional-cellular-automata/Prolog/one-dimensional-cell
+order-by-pair-comparisons-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Order-by-pair-comparisons/Prolog/order-by-pair-comparisons-
+parse-command-line-arguments-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Parse-command-line-arguments/Prolog/parse-command-line-argume
+partition-function-p.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Partition-function-P/Prolog/partition-function-p.pro:12:
+pascals-triangle-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Pascals-triangle/Prolog/pascals-triangle-2.pro:1:
+pascals-triangle-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Pascals-triangle/Prolog/pascals-triangle-4.pro:1:
 password-generator.pl	NONDETERMINISTIC	swipl -q answers differently on two runs (time, randomness or addresses in its output)
-perfect-numbers-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Perfect-numbers/Prolog/perfect-numbers-3.pro:1:
-permutations-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Permutations/Prolog/permutations-2.pro:1:
-permutations-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Permutations/Prolog/permutations-4.pro:1:
-pick-random-element.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Pick-random-element/Prolog/pick-random-element.pro:1:
-poker-hand-analyser.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Poker-hand-analyser/Prolog/poker-hand-analyser.pro:1: Initial
-prime-decomposition-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Prime-decomposition/Prolog/prime-decomposition-2.pro:1:
-program-name-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Program-name/Prolog/program-name-2.pro:1:
-program-termination-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Program-termination/Prolog/program-termination-1.pro:1:
-proper-divisors-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Proper-divisors/Prolog/proper-divisors-2.pro:1:
-remove-duplicate-elements-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Remove-duplicate-elements/Prolog/remove-duplicate-elements-
-remove-duplicate-elements-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Remove-duplicate-elements/Prolog/remove-duplicate-elements-
-rep-string.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Rep-string/Prolog/rep-string.pro:1:
-reverse-a-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Reverse-a-string/Prolog/reverse-a-string-1.pro:1:
-rot-13-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Rot-13/Prolog/rot-13-3.pro:1:
-rpg-attributes-generator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/RPG-attributes-generator/Prolog/rpg-attributes-generator-2.
-sedols-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/SEDOLs/Prolog/sedols-2.pro:1:
-sedols-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/SEDOLs/Prolog/sedols-3.pro:1:
-set-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Set/Prolog/set-2.pro:3:
-sha-1-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/SHA-1/Prolog/sha-1-2.pro:1:
-shell-one-liner-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-1.pro:3:1: Syntax erro
-shell-one-liner-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-2.pro:3:1: Syntax erro
-shell-one-liner-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-3.pro:2:3: Syntax erro
-shell-one-liner-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-4.pro:5:3: Syntax erro
-shell-one-liner-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-5.pro:5:3: Syntax erro
-short-circuit-evaluation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Short-circuit-evaluation/Prolog/short-circuit-evaluation-2.pr
-sierpinski-triangle-graphical-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Sierpinski-triangle-Graphical/Prolog/sierpinski-triangle-grap
-sierpinski-triangle-graphical-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Sierpinski-triangle-Graphical/Prolog/sierpinski-triangle-grap
-sieve-of-eratosthenes-11.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Sieve-of-Eratosthenes/Prolog/sieve-of-eratosthenes-11.pro:7:7
-sieve-of-eratosthenes-9.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Sieve-of-Eratosthenes/Prolog/sieve-of-eratosthenes-9.pro:3:
-simple-windowed-application.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Simple-windowed-application/Prolog/simple-windowed-applicatio
-solve-triangle-solitaire-puzzle.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Solve-triangle-solitaire-puzzle/Prolog/solve-triangle-solitai
-sort-three-variables.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Sort-three-variables/Prolog/sort-three-variables.pro:1:
-stable-marriage-problem-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Stable-marriage-problem/Prolog/stable-marriage-problem-1.pro:
-string-interpolation-included--1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-
-string-interpolation-included--2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-in
-string-interpolation-included--3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-
-string-prepend-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/String-prepend/Prolog/string-prepend-2.pro:1:29: Syntax error
-strip-a-set-of-characters-from-a-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Strip-a-set-of-characters-from-a-string/Prolog/strip-a-set-of
-substring-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Substring/Prolog/substring-2.pro:1:
-sudoku-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Sudoku/Prolog/sudoku-2.pro:1: Initialization goal raised exce
-sum-and-product-of-an-array-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/resources/pascal-demos/rosetta/Task/Sum-and-product-of-an-array/Prolog/sum-and-product-of-an-ar
-tic-tac-toe-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Tic-tac-toe/Prolog/tic-tac-toe-1.pro:1:
-tokenize-a-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Tokenize-a-string/Prolog/tokenize-a-string-2.pro:1:60: Syntax
-twelve-statements.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Twelve-statements/Prolog/twelve-statements.pro:4:2: Syntax er
-unicode-variable-names-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Unicode-variable-names/Prolog/unicode-variable-names-2.pro:1:
-variables-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Variables/Prolog/variables-3.pro:1:
-variables-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Variables/Prolog/variables-4.pro:1:
-voronoi-diagram.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Voronoi-diagram/Prolog/voronoi-diagram.pro:21:16: Syntax erro
-walk-a-directory-recursively-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Walk-a-directory-Recursively/Prolog/walk-a-directory-recursiv
-y-combinator.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Y-combinator/Prolog/y-combinator.pro:1:
-yin-and-yang.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Yin-and-yang/Prolog/yin-and-yang.pro:5:16: Syntax error: Oper
-zebra-puzzle-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Zebra-puzzle/Prolog/zebra-puzzle-1.pro:20:2: Syntax error: Op
-zebra-puzzle-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/resources/pascal-demos/rosetta/Task/Zebra-puzzle/Prolog/zebra-puzzle-3.pro:1:
+perfect-numbers-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Perfect-numbers/Prolog/perfect-numbers-3.pro:1:
+permutations-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Permutations/Prolog/permutations-2.pro:1:
+permutations-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Permutations/Prolog/permutations-4.pro:1:
+pick-random-element.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Pick-random-element/Prolog/pick-random-element.pro:1:
+poker-hand-analyser.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Poker-hand-analyser/Prolog/poker-hand-analyser.pro:1: Initial
+prime-decomposition-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Prime-decomposition/Prolog/prime-decomposition-2.pro:1:
+program-name-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Program-name/Prolog/program-name-2.pro:1:
+program-termination-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Program-termination/Prolog/program-termination-1.pro:1:
+proper-divisors-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Proper-divisors/Prolog/proper-divisors-2.pro:1:
+remove-duplicate-elements-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Remove-duplicate-elements/Prolog/remove-duplicate-elements-
+remove-duplicate-elements-4.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Remove-duplicate-elements/Prolog/remove-duplicate-elements-
+rep-string.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Rep-string/Prolog/rep-string.pro:1:
+reverse-a-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Reverse-a-string/Prolog/reverse-a-string-1.pro:1:
+rot-13-3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Rot-13/Prolog/rot-13-3.pro:1:
+rpg-attributes-generator-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/RPG-attributes-generator/Prolog/rpg-attributes-generator-2.
+sedols-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/SEDOLs/Prolog/sedols-2.pro:1:
+sedols-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/SEDOLs/Prolog/sedols-3.pro:1:
+set-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Set/Prolog/set-2.pro:3:
+sha-1-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/SHA-1/Prolog/sha-1-2.pro:1:
+shell-one-liner-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-1.pro:3:1: Syntax erro
+shell-one-liner-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-2.pro:3:1: Syntax erro
+shell-one-liner-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-3.pro:2:3: Syntax erro
+shell-one-liner-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-4.pro:5:3: Syntax erro
+shell-one-liner-5.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Shell-one-liner/Prolog/shell-one-liner-5.pro:5:3: Syntax erro
+short-circuit-evaluation-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Short-circuit-evaluation/Prolog/short-circuit-evaluation-2.pr
+sierpinski-triangle-graphical-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Sierpinski-triangle-Graphical/Prolog/sierpinski-triangle-grap
+sierpinski-triangle-graphical-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Sierpinski-triangle-Graphical/Prolog/sierpinski-triangle-grap
+sieve-of-eratosthenes-11.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Sieve-of-Eratosthenes/Prolog/sieve-of-eratosthenes-11.pro:7:7
+sieve-of-eratosthenes-9.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Sieve-of-Eratosthenes/Prolog/sieve-of-eratosthenes-9.pro:3:
+simple-windowed-application.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Simple-windowed-application/Prolog/simple-windowed-applicatio
+solve-triangle-solitaire-puzzle.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Solve-triangle-solitaire-puzzle/Prolog/solve-triangle-solitai
+sort-three-variables.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Sort-three-variables/Prolog/sort-three-variables.pro:1:
+stable-marriage-problem-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Stable-marriage-problem/Prolog/stable-marriage-problem-1.pro:
+string-interpolation-included--1.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-
+string-interpolation-included--2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-in
+string-interpolation-included--3.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/String-interpolation-included-/Prolog/string-interpolation-
+string-prepend-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/String-prepend/Prolog/string-prepend-2.pro:1:29: Syntax error
+strip-a-set-of-characters-from-a-string-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Strip-a-set-of-characters-from-a-string/Prolog/strip-a-set-of
+substring-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Substring/Prolog/substring-2.pro:1:
+sudoku-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Sudoku/Prolog/sudoku-2.pro:1: Initialization goal raised exce
+sum-and-product-of-an-array-2.pl	ORACLE_REFUSES	swipl -q reports a load error: Warning: /home/packages/pascal/pascal-demos/rosetta/Task/Sum-and-product-of-an-array/Prolog/sum-and-product-of-an-ar
+tic-tac-toe-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Tic-tac-toe/Prolog/tic-tac-toe-1.pro:1:
+tokenize-a-string-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Tokenize-a-string/Prolog/tokenize-a-string-2.pro:1:60: Syntax
+twelve-statements.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Twelve-statements/Prolog/twelve-statements.pro:4:2: Syntax er
+unicode-variable-names-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Unicode-variable-names/Prolog/unicode-variable-names-2.pro:1:
+variables-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Variables/Prolog/variables-3.pro:1:
+variables-4.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Variables/Prolog/variables-4.pro:1:
+voronoi-diagram.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Voronoi-diagram/Prolog/voronoi-diagram.pro:21:16: Syntax erro
+walk-a-directory-recursively-2.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Walk-a-directory-Recursively/Prolog/walk-a-directory-recursiv
+y-combinator.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Y-combinator/Prolog/y-combinator.pro:1:
+yin-and-yang.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Yin-and-yang/Prolog/yin-and-yang.pro:5:16: Syntax error: Oper
+zebra-puzzle-1.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Zebra-puzzle/Prolog/zebra-puzzle-1.pro:20:2: Syntax error: Op
+zebra-puzzle-3.pl	ORACLE_REFUSES	swipl -q reports a load error: ERROR: /home/packages/pascal/pascal-demos/rosetta/Task/Zebra-puzzle/Prolog/zebra-puzzle-3.pro:1:
 2048.pl	NONDETERMINISTIC	each new tile is placed by random/3 (random_space/3, four_or_two/1), so two games differ; the oracle gives no one ground truth, and its moves are keys read with get_single_char
 anagrams-deranged-anagrams.pl	NEEDS_NETWORK	longest_deranged_anagram/0 reads unixdict.txt through http_open/3 from www.puzzlers.org; the word list is shipped nowhere for its read_file/3 to read instead
 anagrams.pl	NEEDS_NETWORK	anagrams/0 reads unixdict.txt through http_open/3 from wiki.puzzlers.org; the word list is shipped nowhere for its read_file/3 to read instead

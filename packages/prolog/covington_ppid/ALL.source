@@ -1,4 +1,4 @@
 root	/home/packages/prolog/covington_ppid
-origin	the CMU AI Repository, lang/prolog/bookcode/ppid (quintus.tgz, the Quintus Prolog port): the programs of Covington, Nute and Vellino, Prolog Programming in Depth, 1988, as unpacked from /home/resources/prolog-demos/cmu-prolog-bookcode/ppid/quintus.tgz
+origin	the CMU AI Repository, lang/prolog/bookcode/ppid (quintus.tgz, the Quintus Prolog port): the programs of Covington, Nute and Vellino, Prolog Programming in Depth, 1988, as unpacked from /home/packages/prolog/prolog-demos/cmu-prolog-bookcode/ppid/quintus.tgz
 version	24-MAY-88 (0.doc of the archive)
 licence	Copyright (c) 1987 by Michael Covington (0.doc; no licence file; corpus is test data and never ships, skill suites-and-grading 1)

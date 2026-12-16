@@ -1,6 +1,6 @@
 # Pascal-P4 vendored for the SCRIP self-host test (coo, 2026-09-12)
 
-Upstream: `/home/resources/pascal-p4-main/` (the Zurich Pascal-P4 kit as distributed; `comp.p` is the
+Upstream: `/home/packages/pascal/pascal-p4-main/` (the Zurich Pascal-P4 kit as distributed; `comp.p` is the
 lower-cased, entabbed, stripped compiler, `int.p` the P-code interpreter; upstream carries no VCS
 hash -- see `README.upstream.txt`). Copied verbatim, then patched as listed here and NOWHERE ELSE.
 P4 predates ISO 7185 and its original host predefined a few things; each patch names the reason.

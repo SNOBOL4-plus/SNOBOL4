@@ -161,7 +161,7 @@ of the mint-time LEDGER claim. Provenance clause (this file, containing the stri
 
 The SWI bench submodule in `/home/resources/swipl-devel-master/bench/` is EMPTY (recorded in §2);
 the real suite lives in its own repository and was fetched this day:
-`https://github.com/SWI-Prolog/bench.git` @ `d74163e6` → drop at `/home/resources/swi-bench-master/`,
+`https://github.com/SWI-Prolog/bench.git` @ `d74163e6` → drop at `/home/packages/prolog/swi-bench-master/`,
 programs vendored verbatim to `src/swi-bench/` (35 `.pl`, each defining `top/0`, driven upstream by
 `run.pl` with calibrated iteration factors — upstream README vendored beside them as
 `UPSTREAM-README.md`). ⚠ LICENSE: the upstream repo carries NO license file; the set descends from

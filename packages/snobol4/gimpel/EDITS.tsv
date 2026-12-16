@@ -1,4 +1,4 @@
-# EDITS.tsv -- every line of the vendored gimpel package that differs from Catspaw's SPITBOL form (/home/resources/gimpel/SPITBOL),
+# EDITS.tsv -- every line of the vendored gimpel package that differs from Catspaw's SPITBOL form (/home/packages/snobol4/gimpel/SPITBOL),
 # CR and ^Z aside. Lon 2026-09-27 (CEO-1320): verbatim, with only upper-case reserved words for SCRIP acceptance, and any other
 # edit Linux requires. Checked mechanically by SCRIP scripts/util_gimpel_is_the_catspaw_spitbol_form.py.
 # file<TAB>class<TAB>lines<TAB>reason

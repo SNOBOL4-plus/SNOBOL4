@@ -10,7 +10,7 @@ text in `LICENCE`): the thirteen programs of its `vidgets` folder, small GUI pro
 `SOURCES.tsv` names each one's path upstream. Each was given the semicolons SCRIP Icon requires by `util_icon_semicolons.py`, and each
 is proved same-code against its original by the stock translator (`CONVERSION-PROOF.tsv`).
 
-TWO PROGRAMS OF THE ARIZONA RELEASES that left the library (officer_01's census of /home/resources/icon-demos, the cto's row
+TWO PROGRAMS OF THE ARIZONA RELEASES that left the library (officer_01's census of /home/packages/icon/icon-demos, the cto's row
 icon-graphics-the-other-candidates-of-the-demos-census-are-entries-of-gdemos): `vibapp`, the busy-box application of release 9.3's
 `ipl/gdata`, and `foobar`, the window test of release 9.3's `src/runtime`, both public domain by the release's README. `SOURCES.tsv` names
 each one's path in the archive. The census's other candidates that are not rows stand in `NOT-CUT.tsv` with the measured reason.

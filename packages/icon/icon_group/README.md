@@ -2,7 +2,7 @@
 
 IcnGroup: the programs people mailed to icon-group, the Icon language's mailing list, between 1983 and 2003. The source is the list's
 own archive as the Icon Project kept it on its FTP server (`ftp.cs.arizona.edu/icon/newsgrp`, 43 mbox files `groupNNx.txt`, 4643
-messages; here `/home/resources/icon-demos/arizona-ftp-newsgrp`). These are the programs of a working language community: answers to
+messages; here `/home/packages/icon/icon-demos/arizona-ftp-newsgrp`). These are the programs of a working language community: answers to
 "how would the experts handle this", small puzzles, demonstrations of generators, string scanning and co-expressions, bug reports sent
 to the implementors with the program that shows the bug. 189 are graded.
 

@@ -1,6 +1,6 @@
 # uflex
 
-IcnUflex: uflex 0.9, the lexical-analyzer generator of Unicon (`/home/resources/icon-demos/unicon-git/uni/uflex`, a lex in Unicon that
+IcnUflex: uflex 0.9, the lexical-analyzer generator of Unicon (`/home/packages/icon/icon-demos/unicon-git/uni/uflex`, a lex in Unicon that
 writes its scanners in Unicon), run on the 15 lex specifications of its own test folder (`numbers.l`, `wc.l`, `toy.l`, `calcscan.l`, a
 C scanner `clex.l`, C++ `120lex.l`, Java `javalex.l`, Go `go.l`, Rust `rustlex.l`, Python `punylex.l`, Kotlin `k0lex.l`, uflex's own
 `uniflex.l` and others). Each row hands one spec to uflex, and the answer is uflex's log on standard output followed by the scanner it
