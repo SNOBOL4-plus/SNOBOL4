@@ -2,7 +2,7 @@
 # THE INDUSTRY STANDARD is the green book (Griswold, Poage, Polonsky, "The SNOBOL4 Programming Language")
 # per MASTER-PLAN.md's own table; that book is NOT present as a local file on this box (searched
 # /home/resources in full, 2026-09-04: no PDF/text of it anywhere). REFERENCE below cites the SPITBOL
-# Tutorial and Program Reference Manual v3.7 (Emmer/Quillen/Dewar, /home/documentation/spitbol-manual-v3.7.pdf,
+# Tutorial and Program Reference Manual v3.7 (Emmer/Quillen/Dewar, /home/documentation/languages/snobol4/spitbol-manual-v3.7.pdf,
 # 368 pp) instead -- the SAME table names SPITBOL/CSNOBOL4 as the paired reference implementation, and this
 # project's own oracle IS SPITBOL (`sbl -bf`, lib_oracle_flags.sh), so a page cite here is a REAL, checkable
 # citation, never an invention or an "oracle-observed" guess (util_ladder_forms_check.py penalizes those).
