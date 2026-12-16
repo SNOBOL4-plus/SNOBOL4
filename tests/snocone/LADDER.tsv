@@ -22,7 +22,7 @@
 #      from the language entirely 2026-08-24, s272, per ARCH-LANGUAGES.md's own section on it -- citing
 #      report.md there would be citing a table that describes a syntax error). Every row below cites (a) for
 #      the CONCEPT and (b) for the ACTUAL SPELLING wherever they diverge; NOTE says so explicitly per row.
-#      Keyword check: the self-hosting snocone.sc (/home/resources/SNOCONE.zip) uses `procedure`, matching (a);
+#      Keyword check: the self-hosting snocone.sc (/home/packages/snocone/SNOCONE.zip) uses `procedure`, matching (a);
 #      SCRIP's lexer (snocone_lex.c) once mapped only `function`; it maps BOTH since 6643087d8/c21ef5fce and
 #      `procedure` is a graded form as of rung19 (2026-09-13) -- see rung19 NOTE and FINDING-2026-09-03-seat12-snocone-master-70-of-273-reds-were-the-wrong-instrument
 #      -real-board-is-7-of-206.md Class A (procedure keyword: zero implementation, 5 corpus entries affected).

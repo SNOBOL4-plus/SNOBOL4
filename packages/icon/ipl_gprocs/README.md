@@ -13,7 +13,7 @@ need a display: `NAME.display` runs them under the road's `--no-screen`, which g
 the same twice on the oracle (`want_rc` 1 in `ALL.rc`, the stderr cell `merged`: AN ERROR FROM THE ORACLE IS AN ANSWER). The four computations of
 `rgbcomp_driver` fail on the oracle and are kept so; it links `rgbrec` through `rgbcomp`.
 
-THE ANSWERS were cut by the cqo from the graphics build of the oracle, `/home/resources/icon-master-x`, twice in a fresh folder each
+THE ANSWERS were cut by the cqo from the graphics build of the oracle, `/home/oracles/icon-master-x`, twice in a fresh folder each
 time on the screen road, equal twice (`/home/resources/progress/icon-graphics-2026-11-16/other-containers/drivers/cut.sh`).
 `CONTRACT.tsv` is the one of `ipl_gprogs`: the library's procedure folders on the link path, its include folders on the include path.
 

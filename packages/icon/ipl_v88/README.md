@@ -18,7 +18,7 @@ The entries and their inputs (each answer cut twice, a second apart, in two fres
   it stops on a missing termcap file, so the era's `ansi`, which writes the escapes itself, is beside it. rc 0.
 - `hextile ff00 fe01 fc03 f807 f00f`, `sierpinski`, `xprompt What is your name` and `xed doc.txt` (`inputs/doc.txt`, ours, by `in_files`)
   are X-Icon programs of 1991 and 1992. Each calls a window procedure that Icon 9.5 no longer has, so the graphics oracle
-  (`/home/resources/icon-master-x`, on its own display, `util_screen_run.py --no-screen`) stops each with run-time error 106 and its
+  (`/home/oracles/icon-master-x`, on its own display, `util_screen_run.py --no-screen`) stops each with run-time error 106 and its
   traceback, rc 1. An oracle's error is an answer (Lon 2026-11-15), so each is a text entry of the graphics facility (`NAME.display`), graded
   on that text and status.
 

@@ -1,4 +1,4 @@
-# vib, the visual interface builder of the stock oracle (/home/resources/icon-stock-x/bin/vib), started on a new file:
+# vib, the visual interface builder of the stock oracle (/home/oracles/icon-stock-x/bin/vib), started on a new file:
 # argument 1 app.icn
 # Three objects are made by pressing a palette icon and dragging onto the canvas (a button, a label, a rectangle); the button's dialog is opened
 # with the right button, its label typed over and its style set to check; the focused object is moved with the arrow keys; it is copied from the

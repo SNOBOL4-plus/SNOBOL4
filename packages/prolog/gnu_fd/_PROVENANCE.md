@@ -1,6 +1,6 @@
 # packages/prolog/gnu_fd — GNU Prolog finite-domain constraint programs
 
-**Upstream:** the local GNU Prolog drop `/home/resources/gprolog-master/examples/ExamplesFD/`, vendored 2026-09-11 by ceo on Lon's order (*"Get the GNU programs in our corpus repo"*). Same distribution our `gprolog` oracle is built from.
+**Upstream:** the local GNU Prolog drop `/home/packages/prolog/gprolog-master/examples/ExamplesFD/`, vendored 2026-09-11 by ceo on Lon's order (*"Get the GNU programs in our corpus repo"*). Same distribution our `gprolog` oracle is built from.
 **License:** GPL-3 — `COPYING` vendored beside the programs (the gprolog distribution's own).
 
 **Population:** 30 `.pl` constraint programs. We held **zero** of these. What they exercise, by frequency of call:

@@ -25,7 +25,7 @@ THE PROGRAMS are the semicolon-ready texts the `ipl` package already holds (`../
 `CONTRACT.tsv` names the library's procedure folders (`../ipl/gprocs`, `../ipl/procs`) on the link path and its `$include` folders
 (`../ipl/gincl`, `../ipl/incl`) on the include path.
 
-THE ANSWERS were cut from the graphics build of the oracle, `/home/resources/icon-master-x`: the fleet's `icont` and `iconx` 9.5.25a
+THE ANSWERS were cut from the graphics build of the oracle, `/home/oracles/icon-master-x`: the fleet's `icont` and `iconx` 9.5.25a
 built with X (`make X-Configure name=linux`), beside the plain oracle, which is unchanged. Each program was built and run twice on the
 screen road with identical lines, and then twice again under a longer stillness rule with the same lines, by the grader on 2026-11-14
 (`/home/resources/progress/handoffs/grader-2026-11-14/gfx_cut.py`).

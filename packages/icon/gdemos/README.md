@@ -18,7 +18,7 @@ each one's path in the archive. The census's other candidates that are not rows 
 THE ANSWER of a row is the screen road's (skill suites-and-grading, THE SCREEN ROAD): the row's `out_files` names `screen.dump`, and
 `NAME.events` drives what the program is for (the button pressed, the menu opened, the slider dragged), one line
 `screen 1024x768 md5 <md5>` for each still picture, the program ended by its own quit where it has one. Every answer was cut twice,
-equal, from the graphics oracle `/home/resources/icon-master-x`, and `screens/NAME.png` is its first picture for the reader, never
+equal, from the graphics oracle `/home/oracles/icon-master-x`, and `screens/NAME.png` is its first picture for the reader, never
 compared. The programs link the library's graphics procedures from the sibling `ipl` (`CONTRACT.tsv`, as `ipl_gprogs`). The proof of
 an entry is the one prover, `prove_ipl_gprogs_entry.py PKG NAME`.
 

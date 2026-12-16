@@ -1,7 +1,7 @@
 # perf-attribution TSV -- 2026-08-29 hq_P -- row perf-pattern-defer-capture-layer-cure, grading ARM A (SCRIP 8d944ead)
 # instrument: perf stat -e instructions,cycles totals (startup NOT removed) via /home/claude/.tools/bin/perf shim
 #   (/usr/bin/perf is a STUB on kernel 6.17-oem and prints an install hint instead of counting -- reach the shim by absolute path);
-#   RT_OPT=-O0; NOHUGE=1 HEAP_MB=4096; oracle=/home/resources/spitbol-bench-oracle/sbl -bf -s16m (clean, s255);
+#   RT_OPT=-O0; NOHUGE=1 HEAP_MB=4096; oracle=/home/oracles/spitbol-bench-oracle/sbl -bf -s16m (clean, s255);
 #   N per SCALE.tsv; kernels wrapped by bench_wrap.sh --mode=iter --n=N (fixed work, no wall-clock deadline);
 #   SCRIP tree 5ac22e54, pristine build; m4 = ./scrip --compile + gcc -m64 -no-pie against out/libscrip_rt.so
 # INSTRUMENT VALIDATED AGAINST THE BASELINE: the sbl arm reproduces perf-attribution-20260827T233658Z.tsv

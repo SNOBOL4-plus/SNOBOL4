@@ -10,7 +10,7 @@ recorded rather than silently skipped.
 ## 1. Census — every `ExamplesPl/*.pl` accounted for
 
 Re-run fresh this session (not trusted from the mint LEDGER's claim): all 22 flat `.pl`
-files directly under `/home/resources/gprolog-master/examples/ExamplesPl/` are already
+files directly under `/home/packages/prolog/gprolog-master/examples/ExamplesPl/` are already
 present under `src/gnu-examplespl/` (imported verbatim by an earlier row; this row did not
 re-import them, only verifies and documents). None are missing.
 
@@ -53,7 +53,7 @@ skipping them.
 
 ## 2. License — GNU Prolog (`gnu-examplespl` source)
 
-Verified from the drop's own file, `/home/resources/gprolog-master/COPYING` (not assumed
+Verified from the drop's own file, `/home/packages/prolog/gprolog-master/COPYING` (not assumed
 from the task brief's framing, which this confirms correct):
 
 > GNU Prolog is free software. Since version 1.4.0, GNU Prolog distributed under a dual
@@ -96,7 +96,7 @@ open gap for a future row — not assumed either way.
 
 `swipl-devel-master/bench` (an unpopulated git submodule on this machine — `git status` in
 that checkout shows it as a registered-but-uninitialized submodule path) contains **zero
-files**: `ls -la /home/resources/swipl-devel-master/bench/` returns only `.`/`..`. SWI's own
+files**: `ls -la /home/packages/prolog/swipl-devel-master/bench/` returns only `.`/`..`. SWI's own
 bench suite is therefore **not resident** here under that path; the actually-resident
 `swi-vanroy` benchmark set (Section 2 above) was fetched independently from
 `github.com/SWI-Prolog/bench` by an earlier row, not from this submodule. Per the task
@@ -159,7 +159,7 @@ of the mint-time LEDGER claim. Provenance clause (this file, containing the stri
 
 ## 3. SWI-Prolog official benchmark suite — vendored 2026-08-30 (Lon direct: "Look at the SWI and GNU for benchmark programs. Place those in our corpus repo")
 
-The SWI bench submodule in `/home/resources/swipl-devel-master/bench/` is EMPTY (recorded in §2);
+The SWI bench submodule in `/home/packages/prolog/swipl-devel-master/bench/` is EMPTY (recorded in §2);
 the real suite lives in its own repository and was fetched this day:
 `https://github.com/SWI-Prolog/bench.git` @ `d74163e6` → drop at `/home/packages/prolog/swi-bench-master/`,
 programs vendored verbatim to `src/swi-bench/` (35 `.pl`, each defining `top/0`, driven upstream by
