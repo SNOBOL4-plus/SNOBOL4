@@ -8,7 +8,7 @@
 # WITNESS 1 (authority) -- THE RIVAL PROGRAM AND ITS ORACLE'S OUTPUT
 #   rival     SCRIP/scripts/fixtures/rebus_derivation/string_concat.sno   (the same kernel,
 #             transliterated: 4000 single-character appends, then the SIZE of the result)
-#   oracle    /home/resources/x64/bin/sbl -bf string_concat.sno < /dev/null   (SPITBOL, the SNOBOL4
+#   oracle    /home/oracles/spitbol/bin/sbl -bf string_concat.sno < /dev/null   (SPITBOL, the SNOBOL4
 #             correctness oracle -- resolved through lib_oracle_flags.sh, never a hand-built path)
 #   output    4000
 # WITNESS 2 (second witness) -- HAND ARITHMETIC

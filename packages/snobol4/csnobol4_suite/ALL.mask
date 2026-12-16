@@ -25,7 +25,7 @@
 #     B:  JUNK = DUPL('x',5000) ; OUTPUT = 'same' ; REWIND(13) -> memory used 16456 · memory left 1032112
 # Same output, different field. The quantity therefore belongs to the ENGINE's bookkeeping and not to the
 # program's data, which is what clause (b) requires and what clause (4) of the ceiling requires it not to
-# violate. `sbl -bf`, /home/resources/x64/bin/sbl.
+# violate. `sbl -bf`, /home/oracles/spitbol/bin/sbl.
 #
 # ⛔ THE CEILING STILL BINDS AND IS NOT SATISFIED BY THIS FILE ALONE: masked lines are COUNTED AND PRINTED
 # beside the board, and if the masked lines are a MAJORITY of a fixture's divergence that fixture is

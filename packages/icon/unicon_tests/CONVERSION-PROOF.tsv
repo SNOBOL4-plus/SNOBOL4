@@ -1,61 +1,61 @@
 # CONVERSION-PROOF.tsv -- a vendored file of unicon_tests given its semicolons by util_icon_semicolons.py --compile-args=--dialect=unicon, and what unicon -c (the graphics unicon 13.3) says of the upstream original against the converted text (its ucode, the uid line aside); officer_12 2026-11-16, row unicon-graphics-the-nineteen-programs-still-excluded-are-entries-or-carry-their-measured-class
 file	verdict	upstream
-graphics/ftest.icn	same-code	/home/packages/icon/unicon/src/runtime/ftest.icn (unicon d784f58), 3 semicolons
-crypto/badalg.icn	same-code	/home/packages/icon/unicon/tests/crypto/badalg.icn (unicon d784f58), 1 semicolons
-crypto/badkey.icn	same-code	/home/packages/icon/unicon/tests/crypto/badkey.icn (unicon d784f58), 10 semicolons
-crypto/badrole.icn	same-code	/home/packages/icon/unicon/tests/crypto/badrole.icn (unicon d784f58), 4 semicolons
-crypto/badverify.icn	same-code	/home/packages/icon/unicon/tests/crypto/badverify.icn (unicon d784f58), 11 semicolons
-crypto/dtlsecho.icn	same-code	/home/packages/icon/unicon/tests/crypto/dtlsecho.icn (unicon d784f58), 9 semicolons
-crypto/dtls.icn	same-code	/home/packages/icon/unicon/tests/crypto/dtls.icn (unicon d784f58), 4 semicolons
-crypto/encrypt.icn	same-code	/home/packages/icon/unicon/tests/crypto/encrypt.icn (unicon d784f58), 18 semicolons
-crypto/filecrypt.icn	same-code	/home/packages/icon/unicon/tests/crypto/filecrypt.icn (unicon d784f58), 14 semicolons
-crypto/filehash.icn	same-code	/home/packages/icon/unicon/tests/crypto/filehash.icn (unicon d784f58), 10 semicolons
-crypto/filekeyattr.icn	same-code	/home/packages/icon/unicon/tests/crypto/filekeyattr.icn (unicon d784f58), 8 semicolons
-crypto/filekey.icn	same-code	/home/packages/icon/unicon/tests/crypto/filekey.icn (unicon d784f58), 12 semicolons
-crypto/filetamper.icn	same-code	/home/packages/icon/unicon/tests/crypto/filetamper.icn (unicon d784f58), 19 semicolons
-crypto/freshiv.icn	same-code	/home/packages/icon/unicon/tests/crypto/freshiv.icn (unicon d784f58), 10 semicolons
-crypto/hash.icn	same-code	/home/packages/icon/unicon/tests/crypto/hash.icn (unicon d784f58), 13 semicolons
-crypto/hmac.icn	same-code	/home/packages/icon/unicon/tests/crypto/hmac.icn (unicon d784f58), 13 semicolons
-crypto/iv.icn	same-code	/home/packages/icon/unicon/tests/crypto/iv.icn (unicon d784f58), 18 semicolons
-crypto/midattrib.icn	same-code	/home/packages/icon/unicon/tests/crypto/midattrib.icn (unicon d784f58), 5 semicolons
-crypto/opswitch.icn	same-code	/home/packages/icon/unicon/tests/crypto/opswitch.icn (unicon d784f58), 11 semicolons
-crypto/peek.icn	same-code	/home/packages/icon/unicon/tests/crypto/peek.icn (unicon d784f58), 49 semicolons
-crypto/sha512.icn	same-code	/home/packages/icon/unicon/tests/crypto/sha512.icn (unicon d784f58), 7 semicolons
-crypto/sign.icn	same-code	/home/packages/icon/unicon/tests/crypto/sign.icn (unicon d784f58), 14 semicolons
-crypto/tamper.icn	same-code	/home/packages/icon/unicon/tests/crypto/tamper.icn (unicon d784f58), 12 semicolons
-crypto/tlsauth.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlsauth.icn (unicon d784f58), 13 semicolons
-crypto/tlscipher.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlscipher.icn (unicon d784f58), 9 semicolons
-crypto/tlshandle.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlshandle.icn (unicon d784f58), 13 semicolons
-crypto/tlspeek.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlspeek.icn (unicon d784f58), 30 semicolons
-crypto/tlsplain.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlsplain.icn (unicon d784f58), 5 semicolons
-crypto/tlsproto.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlsproto.icn (unicon d784f58), 9 semicolons
-crypto/tlsutil.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlsutil.icn (unicon d784f58), 33 semicolons
-crypto/tlsverify.icn	same-code	/home/packages/icon/unicon/tests/crypto/tlsverify.icn (unicon d784f58), 17 semicolons
-uni_lib/crypto.icn	same-code	/home/packages/icon/unicon/uni/lib/crypto.icn (unicon d784f58), 21 semicolons
-general/cfuncs.icn	same-code	/home/packages/icon/unicon/tests/general/cfuncs.icn (unicon d784f58), 7 semicolons, unicon -c ucode of the original and the converted text equal
-special/monitor.icn	same-code	/home/packages/icon/unicon/tests/special/monitor.icn (unicon d784f58), 4 semicolons
-general/proto.icn	same-code	/home/packages/icon/unicon/tests/general/proto.icn (unicon d784f58), 130 semicolons
-graphics/gpxtest.icn	same-code	/home/packages/icon/unicon/tests/graphics/gpxtest.icn (unicon d784f58), 3364 semicolons; the seed line `local x, y; &random := 12345;` of main is the one changed line, made after the proof (developer_04 2026-11-18)
-bench/auxiliary.icn	same-code	/home/packages/icon/unicon/tests/bench/auxiliary.icn (unicon d784f58), 112 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/binary-trees.icn	same-code	/home/packages/icon/unicon/tests/bench/binary-trees.icn (unicon d784f58), 47 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/chameneos-redux.icn	same-code	/home/packages/icon/unicon/tests/bench/chameneos-redux.icn (unicon d784f58), 64 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/concord.icn	same-code	/home/packages/icon/unicon/tests/bench/concord.icn (unicon d784f58), 31 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/deal.icn	same-code	/home/packages/icon/unicon/tests/bench/deal.icn (unicon d784f58), 30 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/fasta.icn	same-code	/home/packages/icon/unicon/tests/bench/fasta.icn (unicon d784f58), 42 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/ipxref.icn	same-code	/home/packages/icon/unicon/tests/bench/ipxref.icn (unicon d784f58), 7 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/k-nucleotide.icn	same-code	/home/packages/icon/unicon/tests/bench/k-nucleotide.icn (unicon d784f58), 36 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/mandelbrot.icn	same-code	/home/packages/icon/unicon/tests/bench/mandelbrot.icn (unicon d784f58), 1 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/meteor-contest.icn	same-code	/home/packages/icon/unicon/tests/bench/meteor-contest.icn (unicon d784f58), 96 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/n-body.icn	same-code	/home/packages/icon/unicon/tests/bench/n-body.icn (unicon d784f58), 62 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/pool.icn	same-code	/home/packages/icon/unicon/tests/bench/pool.icn (unicon d784f58), 17 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/regex-dna.icn	same-code	/home/packages/icon/unicon/tests/bench/regex-dna.icn (unicon d784f58), 120 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/rsg.icn	same-code	/home/packages/icon/unicon/tests/bench/rsg.icn (unicon d784f58), 80 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/run-benchmark.icn	same-code	/home/packages/icon/unicon/tests/bench/run-benchmark.icn (unicon d784f58), 187 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/run-med.icn	same-code	/home/packages/icon/unicon/tests/bench/run-med.icn (unicon d784f58), 167 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/run-shootout.icn	same-code	/home/packages/icon/unicon/tests/bench/run-shootout.icn (unicon d784f58), 166 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/run-test.icn	same-code	/home/packages/icon/unicon/tests/bench/run-test.icn (unicon d784f58), 241 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
-bench/thread-ring.icn	same-code	/home/packages/icon/unicon/tests/bench/thread-ring.icn (unicon d784f58), 41 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+graphics/ftest.icn	same-code	/home/oracles/unicon/src/runtime/ftest.icn (unicon d784f58), 3 semicolons
+crypto/badalg.icn	same-code	/home/oracles/unicon/tests/crypto/badalg.icn (unicon d784f58), 1 semicolons
+crypto/badkey.icn	same-code	/home/oracles/unicon/tests/crypto/badkey.icn (unicon d784f58), 10 semicolons
+crypto/badrole.icn	same-code	/home/oracles/unicon/tests/crypto/badrole.icn (unicon d784f58), 4 semicolons
+crypto/badverify.icn	same-code	/home/oracles/unicon/tests/crypto/badverify.icn (unicon d784f58), 11 semicolons
+crypto/dtlsecho.icn	same-code	/home/oracles/unicon/tests/crypto/dtlsecho.icn (unicon d784f58), 9 semicolons
+crypto/dtls.icn	same-code	/home/oracles/unicon/tests/crypto/dtls.icn (unicon d784f58), 4 semicolons
+crypto/encrypt.icn	same-code	/home/oracles/unicon/tests/crypto/encrypt.icn (unicon d784f58), 18 semicolons
+crypto/filecrypt.icn	same-code	/home/oracles/unicon/tests/crypto/filecrypt.icn (unicon d784f58), 14 semicolons
+crypto/filehash.icn	same-code	/home/oracles/unicon/tests/crypto/filehash.icn (unicon d784f58), 10 semicolons
+crypto/filekeyattr.icn	same-code	/home/oracles/unicon/tests/crypto/filekeyattr.icn (unicon d784f58), 8 semicolons
+crypto/filekey.icn	same-code	/home/oracles/unicon/tests/crypto/filekey.icn (unicon d784f58), 12 semicolons
+crypto/filetamper.icn	same-code	/home/oracles/unicon/tests/crypto/filetamper.icn (unicon d784f58), 19 semicolons
+crypto/freshiv.icn	same-code	/home/oracles/unicon/tests/crypto/freshiv.icn (unicon d784f58), 10 semicolons
+crypto/hash.icn	same-code	/home/oracles/unicon/tests/crypto/hash.icn (unicon d784f58), 13 semicolons
+crypto/hmac.icn	same-code	/home/oracles/unicon/tests/crypto/hmac.icn (unicon d784f58), 13 semicolons
+crypto/iv.icn	same-code	/home/oracles/unicon/tests/crypto/iv.icn (unicon d784f58), 18 semicolons
+crypto/midattrib.icn	same-code	/home/oracles/unicon/tests/crypto/midattrib.icn (unicon d784f58), 5 semicolons
+crypto/opswitch.icn	same-code	/home/oracles/unicon/tests/crypto/opswitch.icn (unicon d784f58), 11 semicolons
+crypto/peek.icn	same-code	/home/oracles/unicon/tests/crypto/peek.icn (unicon d784f58), 49 semicolons
+crypto/sha512.icn	same-code	/home/oracles/unicon/tests/crypto/sha512.icn (unicon d784f58), 7 semicolons
+crypto/sign.icn	same-code	/home/oracles/unicon/tests/crypto/sign.icn (unicon d784f58), 14 semicolons
+crypto/tamper.icn	same-code	/home/oracles/unicon/tests/crypto/tamper.icn (unicon d784f58), 12 semicolons
+crypto/tlsauth.icn	same-code	/home/oracles/unicon/tests/crypto/tlsauth.icn (unicon d784f58), 13 semicolons
+crypto/tlscipher.icn	same-code	/home/oracles/unicon/tests/crypto/tlscipher.icn (unicon d784f58), 9 semicolons
+crypto/tlshandle.icn	same-code	/home/oracles/unicon/tests/crypto/tlshandle.icn (unicon d784f58), 13 semicolons
+crypto/tlspeek.icn	same-code	/home/oracles/unicon/tests/crypto/tlspeek.icn (unicon d784f58), 30 semicolons
+crypto/tlsplain.icn	same-code	/home/oracles/unicon/tests/crypto/tlsplain.icn (unicon d784f58), 5 semicolons
+crypto/tlsproto.icn	same-code	/home/oracles/unicon/tests/crypto/tlsproto.icn (unicon d784f58), 9 semicolons
+crypto/tlsutil.icn	same-code	/home/oracles/unicon/tests/crypto/tlsutil.icn (unicon d784f58), 33 semicolons
+crypto/tlsverify.icn	same-code	/home/oracles/unicon/tests/crypto/tlsverify.icn (unicon d784f58), 17 semicolons
+uni_lib/crypto.icn	same-code	/home/oracles/unicon/uni/lib/crypto.icn (unicon d784f58), 21 semicolons
+general/cfuncs.icn	same-code	/home/oracles/unicon/tests/general/cfuncs.icn (unicon d784f58), 7 semicolons, unicon -c ucode of the original and the converted text equal
+special/monitor.icn	same-code	/home/oracles/unicon/tests/special/monitor.icn (unicon d784f58), 4 semicolons
+general/proto.icn	same-code	/home/oracles/unicon/tests/general/proto.icn (unicon d784f58), 130 semicolons
+graphics/gpxtest.icn	same-code	/home/oracles/unicon/tests/graphics/gpxtest.icn (unicon d784f58), 3364 semicolons; the seed line `local x, y; &random := 12345;` of main is the one changed line, made after the proof (developer_04 2026-11-18)
+bench/auxiliary.icn	same-code	/home/oracles/unicon/tests/bench/auxiliary.icn (unicon d784f58), 112 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/binary-trees.icn	same-code	/home/oracles/unicon/tests/bench/binary-trees.icn (unicon d784f58), 47 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/chameneos-redux.icn	same-code	/home/oracles/unicon/tests/bench/chameneos-redux.icn (unicon d784f58), 64 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/concord.icn	same-code	/home/oracles/unicon/tests/bench/concord.icn (unicon d784f58), 31 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/deal.icn	same-code	/home/oracles/unicon/tests/bench/deal.icn (unicon d784f58), 30 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/fasta.icn	same-code	/home/oracles/unicon/tests/bench/fasta.icn (unicon d784f58), 42 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/ipxref.icn	same-code	/home/oracles/unicon/tests/bench/ipxref.icn (unicon d784f58), 7 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/k-nucleotide.icn	same-code	/home/oracles/unicon/tests/bench/k-nucleotide.icn (unicon d784f58), 36 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/mandelbrot.icn	same-code	/home/oracles/unicon/tests/bench/mandelbrot.icn (unicon d784f58), 1 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/meteor-contest.icn	same-code	/home/oracles/unicon/tests/bench/meteor-contest.icn (unicon d784f58), 96 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/n-body.icn	same-code	/home/oracles/unicon/tests/bench/n-body.icn (unicon d784f58), 62 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/pool.icn	same-code	/home/oracles/unicon/tests/bench/pool.icn (unicon d784f58), 17 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/regex-dna.icn	same-code	/home/oracles/unicon/tests/bench/regex-dna.icn (unicon d784f58), 120 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/rsg.icn	same-code	/home/oracles/unicon/tests/bench/rsg.icn (unicon d784f58), 80 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/run-benchmark.icn	same-code	/home/oracles/unicon/tests/bench/run-benchmark.icn (unicon d784f58), 187 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/run-med.icn	same-code	/home/oracles/unicon/tests/bench/run-med.icn (unicon d784f58), 167 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/run-shootout.icn	same-code	/home/oracles/unicon/tests/bench/run-shootout.icn (unicon d784f58), 166 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/run-test.icn	same-code	/home/oracles/unicon/tests/bench/run-test.icn (unicon d784f58), 241 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
+bench/thread-ring.icn	same-code	/home/oracles/unicon/tests/bench/thread-ring.icn (unicon d784f58), 41 semicolons; ucode equal to the original's with the uid line aside (unicon -s -c, each file alone; row icon-unicon-unitests-bench-auxiliary-and-the-four-run-programs-are-entries)
 bench/printf.icn	same-code	/home/corpus/packages/icon/uni_ipl/procs/printf.icn (the origin file, byte-identical: the copy is cmp-equal)
 bench/sort.icn	same-code	/home/corpus/packages/icon/ipl/procs/sort.icn (the origin file, byte-identical: the copy is cmp-equal)
 bench/findre.icn	same-code	/home/corpus/packages/icon/ipl/procs/findre.icn (the origin file, byte-identical: the copy is cmp-equal)
-bench/generate.icn	same-code	/home/packages/icon/unicon/tests/bench/generate.icn (unicon d784f58), the origin copy given 137 semicolons by hand; unicon -c gives byte-identical ucode (33975 bytes, md5 bbfefee2203f) for the origin copy and the semicolon form
+bench/generate.icn	same-code	/home/oracles/unicon/tests/bench/generate.icn (unicon d784f58), the origin copy given 137 semicolons by hand; unicon -c gives byte-identical ucode (33975 bytes, md5 bbfefee2203f) for the origin copy and the semicolon form

@@ -9,7 +9,7 @@
 # WITNESS 1 (authority) -- THE RIVAL PROGRAM AND ITS ORACLE'S OUTPUT
 #   rival     SCRIP/scripts/fixtures/rebus_derivation/arith_loop.sno   (the same kernel, transliterated:
 #             same accumulator, same bounds 1..300000, same single output)
-#   oracle    /home/resources/x64/bin/sbl -bf arith_loop.sno < /dev/null   (SPITBOL, the SNOBOL4
+#   oracle    /home/oracles/spitbol/bin/sbl -bf arith_loop.sno < /dev/null   (SPITBOL, the SNOBOL4
 #             correctness oracle -- resolved through lib_oracle_flags.sh, never a hand-built path)
 #   output    45000150000
 # WITNESS 2 (second witness) -- HAND ARITHMETIC

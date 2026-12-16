@@ -34,7 +34,7 @@ Physical memory: 32215986176 bytes
 Revision 1_d784f58
 Arch x86_64
 CPU cores 16
-Binaries at /home/resources/oracles-graphics/unicon/bin/
+Binaries at /home/oracles/unicon-graphics/bin/
     i        j       ~j      i & j    i | j    i ^ j   i << j   i >> j
        1        0
 00000001 00000000 FFFFFFFF 00000000 00000001 00000001 00000001 00000001 

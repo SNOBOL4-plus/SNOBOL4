@@ -60,9 +60,9 @@ not ok 27 - Non::Existent::Package module can be use-d ok # TODO mitigate failin
 # Could not find Non::Existent::Package in:
 #     /tmp/s4e/cao/fudge/m/S24-testing
 #     /home/satirical/.raku
-#     /home/resources/rakudo-local/share/perl6/site
-#     /home/resources/rakudo-local/share/perl6/vendor
-#     /home/resources/rakudo-local/share/perl6/core
+#     /home/oracles/rakudo/share/perl6/site
+#     /home/oracles/rakudo/share/perl6/vendor
+#     /home/oracles/rakudo/share/perl6/core
 #     CompUnit::Repository::AbsolutePath<3394136781168>
 #     CompUnit::Repository::NQP<3394009278400>
 #     CompUnit::Repository::Perl5<3394009278440>

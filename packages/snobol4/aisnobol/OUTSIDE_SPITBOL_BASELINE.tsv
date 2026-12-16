@@ -15,5 +15,5 @@
 # sorted list. A per-program oracle pass MUST honour each program's own argv and stdin fixtures or it will
 # manufacture refusals and quietly shrink the denominator, which is the direction that flatters us.
 #
-# Oracle: /home/resources/x64/bin/sbl -bf, 2026-09-08, each program with its own .IN and .argv where present.
+# Oracle: /home/oracles/spitbol/bin/sbl -bf, 2026-09-08, each program with its own .IN and .argv where present.
 # Columns: name <TAB> ORACLE_REFUSES|CONTAINER_OR_LIBRARY <TAB> does not run in SPITBOL: <error, file(line)>; source checked <date> (<who>): stmt <line> <source> -- <why>

@@ -13,7 +13,7 @@
 # environment or on a name collision -- not a program that is wrong. That is what makes it a baseline
 # question rather than a defect.
 #
-# Oracle: /home/resources/x64/bin/sbl -bf, run 2026-09-08 in a scratch copy with the suite's own testpgms.in.
+# Oracle: /home/oracles/spitbol/bin/sbl -bf, run 2026-09-08 in a scratch copy with the suite's own testpgms.in.
 # Columns: name <TAB> ORACLE_REFUSES <TAB> does not run in SPITBOL: <error, file(line)>; source checked <date> (<who>): stmt <line> <source> -- <why>
 #
 # ⭐ 2026-09-27 hq_snobol4, ceo CEO-1316 on Lon's word ("I want to see TPgm go to 8/8. I'm tired of seeing that 1/8."): test4, test5,

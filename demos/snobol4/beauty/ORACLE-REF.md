@@ -8,9 +8,9 @@ Ruling: NEITHER. It is a program, the oracle runs it, and it is graded like ever
 `corpus/include/*.inc`:
 
 ```
-$ /home/resources/x64/bin/sbl -bf beauty.sno < beauty.in        # beauty.in -> ../roman/roman.sno
+$ /home/oracles/spitbol/bin/sbl -bf beauty.sno < beauty.in        # beauty.in -> ../roman/roman.sno
 rc=0, 15 lines -- roman.sno re-laid on the beautifier's four tab stops = beauty.ref
-$ /home/resources/x64/bin/sbl -bf beauty.sno < beauty.sno       # the workhorse input
+$ /home/oracles/spitbol/bin/sbl -bf beauty.sno < beauty.sno       # the workhorse input
 rc=0, 618 lines, byte-identical to beauty.sno (the beautifier's own source is a fixed point)
 ```
 

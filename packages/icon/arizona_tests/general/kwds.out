@@ -46,7 +46,7 @@
    &features: Revision 1_d784f58
    &features: Arch x86_64
    &features: CPU cores 16
-   &features: Binaries at /home/resources/oracles-graphics/unicon/bin/
+   &features: Binaries at /home/oracles/unicon-graphics/bin/
       &input: &input
    &interval: [failed]
       &lcase: &lcase  [size 26]

@@ -51317,7 +51317,7 @@ Physical memory: 32215977984 bytes
 Revision 1_d784f58
 Arch x86_64
 CPU cores 16
-Binaries at /home/resources/oracles-graphics/unicon/bin/
+Binaries at /home/oracles/unicon-graphics/bin/
 #----------- 150 test_gate_icn_ipl_reason_is_the_oracles_own_words__gatefix_argv
 argc=0
 #----- 151 test_gate_icn_ipl_reason_is_the_oracles_own_words__gatefix_undeclared

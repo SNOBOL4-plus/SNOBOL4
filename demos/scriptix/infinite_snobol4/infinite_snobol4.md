@@ -67,7 +67,7 @@
 // over an indirect variable (.$x, a SPITBOL form; hq_snobol4's row). A call saves and restores the cell that shares its
 // name, so calling f leaves the cell f as it was.
 // Arguments, key=value: batch=N (1024 default; 2048, 4096, 8192 at a time), sbl=COMMAND (the child's oracle command, default
-// /home/resources/x64/bin/sbl -bf), and the generator's own words, each handed to the Icon section's inf_opt: walk=
+// /home/oracles/spitbol/bin/sbl -bf), and the generator's own words, each handed to the Icon section's inf_opt: walk=
 // random|every|both kind=expr|match|both count= limit= seed= elimit= plimit= climit= preset=0|1|2|3 (3 the closed world,
 // the default; 0 alternates 1 and 2 by batch) batches=N (stop after N batches; 0, the default, runs the generator dry)
 // scope=N (0 to the Icon section's inf_scope_max(): the construct families of DESIGN-PLAN random-codegen-scope's steps 1..N;
@@ -75,7 +75,7 @@
 &TRIM = 1;
 inf_safe = DUPL('.', 32) SUBSTR(&ALPHABET, 33, 95) DUPL('.', 129);
 inf_bsize = 1024;
-inf_sbl = '/home/resources/x64/bin/sbl -bf';
+inf_sbl = '/home/oracles/spitbol/bin/sbl -bf';
 // AN AGGREGATE IS RENDERED BY WHAT IT HOLDS (DESIGN-PLAN random-codegen-scope step 9, R3; inf_eval.sno's renderer statement for
 // statement): an ARRAY as ARRAY, its prototype and its items by index in brackets, a two-dimensional one row after row; a TABLE as
 // TABLE, its size (the rows CONVERT gives it, which hold only the entries whose value is not null) and its entries key=value in

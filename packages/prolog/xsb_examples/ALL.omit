@@ -10,7 +10,7 @@ libwww/testsuite.P: NEEDS-C-COMPILER: the source names import libwww_request/1 f
 lips_mega.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 37 and 37 bytes
 map.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 5432 and 5432 bytes
 nrev.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 137 and 88 bytes
-pcretest.P: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: /home/packages/prolog/xsb/XSB/packages/pcre/cc/pcre4pl.c:38:10: fatal error: pcre.h: No such file or directory
+pcretest.P: NO-OUTPUT: nothing on standard output, exit 0; a dead engine would earn the same; stderr: /home/oracles/xsb/XSB/packages/pcre/cc/pcre4pl.c:38:10: fatal error: pcre.h: No such file or directory
 queens.P: DIFFERS-BETWEEN-RUNS: exit 0 and 0, 5426 and 5426 bytes
 sgml/sgmltest.P: NEEDS-NETWORK: the source names url('http://
 xpath/xpathtest.P: NEEDS-NETWORK: the source names url('http://

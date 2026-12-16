@@ -2,7 +2,7 @@
 
 The test programs of CSNOBOL4 2.3.3 by Philip L. Budne (the distribution's `test/` folder), graded against SPITBOL (`sbl -bf`), the one SNOBOL4 oracle. CSNOBOL4 itself is a population here, never a second oracle.
 
-Source: http://www.regressive.org/snobol4/csnobol4, release 2.3.3 of 2025-05-19. The distribution is read in place at `/home/resources/csnobol4`.
+Source: http://www.regressive.org/snobol4/csnobol4, release 2.3.3 of 2025-05-19. The distribution is read in place at `/home/oracles/csnobol4`.
 
 ## The form
 

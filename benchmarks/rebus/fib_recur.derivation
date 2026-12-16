@@ -9,7 +9,7 @@
 # WITNESS 1 (authority) -- THE RIVAL PROGRAM AND ITS ORACLE'S OUTPUT
 #   rival     SCRIP/scripts/fixtures/rebus_derivation/fib_recur.sno   (the same kernel, transliterated:
 #             naive double recursion, same base case n<2, same argument 24)
-#   oracle    /home/resources/x64/bin/sbl -bf fib_recur.sno < /dev/null   (SPITBOL, the SNOBOL4
+#   oracle    /home/oracles/spitbol/bin/sbl -bf fib_recur.sno < /dev/null   (SPITBOL, the SNOBOL4
 #             correctness oracle -- resolved through lib_oracle_flags.sh, never a hand-built path)
 #   output    46368
 # WITNESS 2 (second witness) -- HAND ARITHMETIC

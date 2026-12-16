@@ -13,7 +13,7 @@
 #   more than one END      -- the file is not one program, so there is nothing single to grade.
 # Only the first is about the SNOBOL4 in the file. The other two are about the file.
 #
-# Oracle: /home/resources/x64/bin/sbl -bf. Columns: name <TAB> ORACLE_REFUSES|CONTAINER_OR_LIBRARY <TAB>
+# Oracle: /home/oracles/spitbol/bin/sbl -bf. Columns: name <TAB> ORACLE_REFUSES|CONTAINER_OR_LIBRARY <TAB>
 # does not run in SPITBOL: <error, file(line)>; source checked <date> (<who>): stmt <line> <source> -- <why>
 # ⭐ CEO-1344 (the coo 2026-09-28): a run-time FATAL BLOCK at rc=0 is an ANSWER -- the oracle's block on stdout, graded through the
 # rendered SCRIP block and ALL.mask -- so 1brc.sno (ERROR 121 at stmt 56) and asgn1.sno (ERROR 038 at stmt 5) LEFT this record: they are in the baseline, graded by

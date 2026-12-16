@@ -12,7 +12,7 @@
 # REFERENCE cites roast (the official Raku spec-test suite, vendored at /home/packages/raku/roast) by its
 # Synopsis-numbered directory/file, per the task's "roast S-numbers" instruction -- NOT what SCRIP happens to
 # implement, so a census that only named the implementation could never show a gap. Oracle is Rakudo 2026.05
-# (rakudo_bin() in lib_oracle_flags.sh, prefers /home/resources/rakudo-local/bin/raku).
+# (rakudo_bin() in lib_oracle_flags.sh, prefers /home/oracles/rakudo/bin/raku).
 #
 # RUNGS 00-09 were built pre-census (row raku-construct-ladder-from-rung-0, seat11 2026-09-03: one coarse
 # witness per rung, verified against Rakudo). This file is their FIRST declared census (task step 1), written

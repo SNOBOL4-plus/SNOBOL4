@@ -1,6 +1,6 @@
 # xsb_examples
 
-XSB's own examples (https://git.code.sf.net/p/xsb/code, LGPL 2 or later), read IN PLACE from `/home/packages/prolog/xsb/XSB/examples` (`ALL.source`); no file of it is
+XSB's own examples (https://git.code.sf.net/p/xsb/code, LGPL 2 or later), read IN PLACE from `/home/oracles/xsb/XSB/examples` (`ALL.source`); no file of it is
 stored here (CIO-92, CIO-96). This folder holds our index (`ALL.csv`), each entry's answer `NAME.out` cut from xsb 5.0.0, `ALL.omit`, which names every program that
 is no entry with its verdict, and OUR OWN driver `drive.P` with the launch line that names it (`ALL.launch`, CIO-83). Built by
 the project's package builder (COO-508, COO-513).

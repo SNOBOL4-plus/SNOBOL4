@@ -1,6 +1,6 @@
 # unicon_tests/upstream -- the distribution's own files that grade nothing here
 
-Source: `/home/packages/icon/unicon/tests` (the Unicon git drop d784f58, 2026-09-06; Unicon 13.3), vendored by
+Source: `/home/oracles/unicon/tests` (the Unicon git drop d784f58, 2026-09-06; Unicon 13.3), vendored by
 the project's vendoring script. See `../README.md` for the package.
 
 Moved here on 2026-11-10 by the coo (COO-502 (g), CIO-115), each file at the path it had in the package, when the

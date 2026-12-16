@@ -27491,7 +27491,7 @@ C
 *  2 MB in 20000, because every collection walks the TITLE of every live block, so block COUNT and not
 *  byte count is what makes a retaining witness slow. The first shape timed out against the coverage
 *  tool's own 60s probe ceiling; this one holds the same bytes past the window at a tenth of the walk.
-*  The .ref is cut from /home/resources/x64/bin/sbl -bf, not from ./scrip.
+*  The .ref is cut from /home/oracles/spitbol/bin/sbl -bf, not from ./scrip.
           N = 2000
           A = ARRAY(N)
           I = 0
@@ -27650,8 +27650,8 @@ f4 value [3]
 * Oracle: VERIFIED IDENTICAL under BOTH x64/bin/sbl -bf (SPITBOL) and CSNOBOL4B 2.3.3 snobol4 -f --
 * .ref is safe to grade against either.
 * Run from corpus/include so -INCLUDE resolves (same convention as util_run_beauty_oracle.sh):
-*   (cd corpus/include && /home/resources/x64/bin/sbl -bf ../probe/beauty_readwrite_roundtrip.sno)
-*   (cd corpus/include && /home/resources/csnobol4/snobol4 -f -b ../probe/beauty_readwrite_roundtrip.sno)
+*   (cd corpus/include && /home/oracles/spitbol/bin/sbl -bf ../probe/beauty_readwrite_roundtrip.sno)
+*   (cd corpus/include && /home/oracles/csnobol4/snobol4 -f -b ../probe/beauty_readwrite_roundtrip.sno)
 *---------------------------------------------------------------------------------------------------
 -INCLUDE 'global.inc'
 -INCLUDE 'ReadWrite.inc'
@@ -30359,7 +30359,7 @@ end 0
 *  A VARIABLE.  Measured with it and against it: FENCE alternation NULL is green, FENCE NULL
 *  NULL alternation is red, and an element BEFORE the fence does not change either verdict, so
 *  it is adjacency to the fence on the RIGHT that decides it.
-*  ORACLE: /home/resources/x64/bin/sbl -bf matches all four.  REF CUT LIVE from it.
+*  ORACLE: /home/oracles/spitbol/bin/sbl -bf matches all four.  REF CUT LIVE from it.
 *
          &ANCHOR = 1
          G = '(' SPAN('AB') ')'
@@ -33189,7 +33189,7 @@ NOMATCH 4
 *  SPITBOL TEST PROGRAM #5 -- DEMONSTRATION VERSION OF TREESORT4, decomposed into the master by
 *  cfo 2026-09-13 on CEO-725 (Lon, in-chat to ceo: "You should do all 8 SPITBOL test programs").
 *  SOURCE: corpus/packages/snobol4/spitbol_testpgms/test5.spt, byte-identical except ONE line.
-*  THE ONE EDIT IS THE STATEMENT THE ORACLE ITSELF REFUSES.  Under /home/resources/x64/bin/sbl -bf
+*  THE ONE EDIT IS THE STATEMENT THE ORACLE ITSELF REFUSES.  Under /home/oracles/spitbol/bin/sbl -bf
 *  line 6 `INPUT(.INPUT,,72)` raises ERROR 116 -- inappropriate file specification for input, at
 *  statement 4, and the oracle then prints its own fatal-termination accounting and exits rc=0.
 *  71 of the 77 lines were never executed by the oracle, so the whole TREESORT4 algorithm sat
@@ -40256,7 +40256,7 @@ hi                                                                             1
 *  all of them the same refused construct.  Lines 4-6 associate TITLE, DEALER and SKIP with
 *  FORTRAN logical unit 6 and a Hollerith FORMAT string; the first of them raises ERROR 160 --
 *  inappropriate file specification for output, at statement 2 of 132, under
-*  /home/resources/x64/bin/sbl -bf, which then prints its fatal-termination accounting and exits
+*  /home/oracles/spitbol/bin/sbl -bf, which then prints its fatal-termination accounting and exits
 *  rc=0.  130 of 132 lines were never executed by the oracle and the program sat OUTSIDE the
 *  graded denominator while the record said it "does not run in SPITBOL".
 *  The three associations are REPLACED BY COMMENTS.  Without them TITLE, DEALER and SKIP are
@@ -45239,7 +45239,7 @@ PASS: 9 word list miss
 *  SPITBOL TEST PROGRAM #7 -- SYMBOL TABLE GENERATOR, decomposed into the master by cfo
 *  2026-09-13 on CEO-725 (Lon, in-chat to ceo: "You should do all 8 SPITBOL test programs").
 *  SOURCE: corpus/packages/snobol4/spitbol_testpgms/test7.spt, with TWO classes of edit, both of
-*  them statements /home/resources/x64/bin/sbl -bf refuses:
+*  them statements /home/oracles/spitbol/bin/sbl -bf refuses:
 *  (1) line 10 `DATA('SYMB(CHAR,LINK,ALT,ASSOC,SUCC)')` raises ERROR 248 -- attempted redefinition
 *      of system function, at statement 1 of 142, because the FIELD NAME CHAR collides with
 *      SPITBOL's own CHAR builtin.  The field is renamed CHR at its declaration and at its seven
@@ -59924,7 +59924,7 @@ memory left (bytes)  1032016
 *  2026-09-13 on CEO-725 (Lon, in-chat to ceo: "You should do all 8 SPITBOL test programs").
 *  SOURCE: corpus/packages/snobol4/spitbol_testpgms/test4.spt, byte-identical except ONE line:
 *  line 65 `INPUT(.INPUT,,72)` raises ERROR 116 -- inappropriate file specification for input, at
-*  statement 37 of 99, under /home/resources/x64/bin/sbl -bf.  The association is REPLACED BY A
+*  statement 37 of 99, under /home/oracles/spitbol/bin/sbl -bf.  The association is REPLACED BY A
 *  COMMENT; INPUT is already associated with standard input.
 *  THIS ENTRY IS RED AT MINT AND THAT IS WHY IT IS HERE.  The oracle runs the whole program, 1366
 *  lines, and SCRIP disagrees on exactly FOUR of them: the recognizer says SYNTACTIC ERROR where
