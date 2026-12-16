@@ -6,6 +6,10 @@ messages; here `/home/resources/icon-demos/arizona-ftp-newsgrp`). These are the 
 "how would the experts handle this", small puzzles, demonstrations of generators, string scanning and co-expressions, bug reports sent
 to the implementors with the program that shows the bug. 189 are graded.
 
+READ IN PLACE, NOT HOSTED (Lon 2026-12-16: "Move out the icon_group into /home/packages folder."): each program is its poster's and the
+list gave no licence, so the 189 `NAME.icn` and the 63 `NAME.in` stand in `/home/packages/icon/icon_group` (`ALL.source`); this
+folder keeps only the answers (`NAME.out`), the rows and the records. Where the text below says a program stands here, read that folder.
+
 THE MINING (`/home/resources/progress/handoffs/grader-2026-11-14/igroup_mine.py`, then `igroup_pack.py`): a candidate is a run of whole
 procedures and top-level declarations (`global`, `record`, `link`, comments) in a message's own text, never in a quoted reply, that
 holds a `main` procedure; a line of prose ends the run. 523 distinct candidates. `MINED.tsv` names every one and what became of it:

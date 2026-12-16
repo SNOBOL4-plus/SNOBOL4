@@ -1,3 +1,0 @@
-procedure main()
-   write( 3^0 );
-end  # procedure main

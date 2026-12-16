@@ -1,3 +1,0 @@
-procedure main()
-    every writes( reverse( read() ) );
-end
